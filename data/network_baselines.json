@@ -1,0 +1,47 @@
+{
+  "version": "2026.12",
+  "baselines": [
+    {
+      "id": "visa-infinite-2026",
+      "network": "Visa",
+      "tier": "Infinite",
+      "title": "Visa 無限卡 2026 國際組織通用基準禮遇",
+      "effective_period": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "airport_transfer": {
+        "eligibility": "以台灣發行之 Visa 無限卡購買國際線機票全額或國外團費總金額 8 成以上且付款成功",
+        "paid_fee_min_twd": 375,
+        "summary": "台北／新北⇄桃園機場 NT$475 起（原價 NT$1,300）；桃園⇄桃機、台中⇄清泉崗、高雄⇄小港 NT$375 起（肯驛等特約平台）",
+        "surcharges": "夜間時段、連續假期及偏遠跨區依預約平台公告加價；一般建議提前 3 工作天（連假 7 工作天）預約"
+      },
+      "airport_lounge": {
+        "summary": "Visa 無限卡組織層面無全面免費額度，主要仰賴各發卡銀行自訂權益；部分商務無限卡可享 U.First 全球貴賓室專案自費優惠價 NT$399 起／次",
+        "paid_fee_min_twd": 399
+      },
+      "source_url": "https://www.visa.com.tw/"
+    },
+    {
+      "id": "mastercard-world-2026",
+      "network": "Mastercard",
+      "tier": "World / World Business / World Elite",
+      "title": "Mastercard 世界卡・世界商務・世界之極 2026 國際組織通用基準禮遇",
+      "effective_period": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "airport_transfer": {
+        "eligibility": "預約用車前 6 個月內以該 Mastercard 刷國外機票或國外團費單筆達 NT$10,000（含）以上",
+        "paid_fee_min_twd": 528,
+        "summary": "台灣指定區域單趟優惠價 NT$528 起（每人每卡別限 4 次／年；超過次數享次階優惠價約 NT$838 起；富邦 Costco 世界卡另有 NT$475 起專案）",
+        "surcharges": "夜間（22:00–06:00）+NT$200；連續假期尖峰時段 +NT$400～NT$600 且須提前 7 工作天預約"
+      },
+      "airport_lounge": {
+        "summary": "享免 2 年 U.First（原龍騰體系）全球貴賓室會籍費；組織通用自費優惠價約 NT$850～NT$890 起／人次（攜伴同價）",
+        "paid_fee_min_twd": 850
+      },
+      "source_url": "https://www.priceless.com/"
+    }
+  ]
+}

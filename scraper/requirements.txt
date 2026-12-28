@@ -1,0 +1,6 @@
+# Optional accelerators for GitHub Actions CI.
+# Core scraper modules and unit tests also run with Python stdlib only.
+beautifulsoup4>=4.12.0
+lxml>=5.2.0
+pymupdf>=1.24.0
+pyyaml>=6.0.1

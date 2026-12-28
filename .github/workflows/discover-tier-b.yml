@@ -1,0 +1,35 @@
+name: Discover New Tier B World/Infinite Cards
+
+on:
+  schedule:
+    # 每季（1/4/7/10 月）1 日台灣時間 03:00（0 Token 掃描）
+    - cron: "0 19 31 12,3,6,9 *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Scan Tier B banks (0 Token)
+        run: python3 scraper/run_update.py --scope discover_tier_b --llm-mode deterministic_only --dry-run
+
+      - name: Open issue if potential new cards detected
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f scraper/out/tier_b_discoveries.json ]; then
+            BODY="以下 Tier B 銀行總覽頁偵測到新的「世界卡／無限卡」關鍵字，請確認是否為新上市卡片：\n\n\`\`\`json\n$(cat scraper/out/tier_b_discoveries.json)\n\`\`\`"
+            gh issue create --title "🆕 Tier B 銀行偵測到潛在新世界／無限卡" --body "$(printf '%b' "$BODY")" || true
+          fi

@@ -1,0 +1,149 @@
+{
+  "version": "2026.12",
+  "events": [
+    {
+      "id": "evt-2027-01-skbank-taishin-merger",
+      "date": "2027-01-01",
+      "category": "merger",
+      "severity": "major",
+      "bank_ids": ["skbank", "taishin"],
+      "title": "台新銀行 ✕ 新光銀行正式合併（台新存續、新光消滅）",
+      "summary": "兩行於 2027/01/01 合併，原新光鼎鑽財富無限卡／無限卡將陸續換發台新財富無限卡，原新光世界卡換發台新尊爵世界卡；紅利以 100 點＝6 點台新 Point 轉換。"
+    },
+    {
+      "id": "evt-2027-01-ktb-sinopac-merger",
+      "date": "2027-01-01",
+      "category": "merger",
+      "severity": "major",
+      "bank_ids": ["ktb", "sinopac"],
+      "title": "永豐銀行 ✕ 京城銀行正式合併（永豐存續、京城消滅）",
+      "summary": "京城銀行（2010 年起已無信用卡業務）於 2027/01/01 正式併入永豐銀行。"
+    },
+    {
+      "id": "evt-2027-01-feib-pp-end",
+      "date": "2027-01-01",
+      "category": "benefit_change",
+      "severity": "medium",
+      "bank_ids": ["feib"],
+      "title": "遠東商銀終止 Priority Pass 新貴通卡新申辦",
+      "summary": "遠銀公告 2027/01/01 起終止 PP 卡新申辦，後續主要改以 U.First 全球貴賓室或既有 PP 卡效期內續用。"
+    },
+    {
+      "id": "evt-2027-01-obank-lounge-platform",
+      "date": "2027-01-01",
+      "category": "benefit_change",
+      "severity": "medium",
+      "bank_ids": ["obank"],
+      "title": "王道銀行財富無限卡切換機場貴賓室新平台",
+      "summary": "LoungeKey 合作服務至 2026/12/31 止，自 2027/01/01 起啟用全新機場貴賓室平台。"
+    },
+    {
+      "id": "evt-2026-12-ctbc-xue-end",
+      "date": "2026-12-31",
+      "category": "discontinued",
+      "severity": "medium",
+      "bank_ids": ["ctbc"],
+      "title": "中國信託學學認同卡（學學鼎極無限卡）合約終止",
+      "summary": "2026/12/31 合約屆滿，2027/01/01 起全面停用；符合資格舊戶自 2026/11 起換發終身免年費之「鼎極卡(中信點)」。"
+    },
+    {
+      "id": "evt-2026-12-esun-taipei-dentist",
+      "date": "2026-12-01",
+      "category": "discontinued",
+      "severity": "low",
+      "bank_ids": ["esun"],
+      "title": "玉山雙北市牙醫師公會會員卡停止發行",
+      "summary": "雙北市牙醫師公會卡合約到期停發，但全聯會牙醫師無限卡系列仍正常發行。"
+    },
+    {
+      "id": "evt-2026-10-skbank-stop-apply",
+      "date": "2026-10-30",
+      "category": "discontinued",
+      "severity": "major",
+      "bank_ids": ["skbank"],
+      "title": "新光銀行無限卡、世界卡全面停止受理新申辦",
+      "summary": "配合 2027/01/01 併入台新銀行，新光無限卡、世界卡與義大世界一卡通聯名卡（鈦金卡）於 2026/10/30 全面停止進件。"
+    },
+    {
+      "id": "evt-2026-10-sc-linebank-stop",
+      "date": "2026-10-01",
+      "category": "discontinued",
+      "severity": "medium",
+      "bank_ids": ["sc", "linebank"],
+      "title": "渣打 LINE Bank 聯名卡（Mastercard 世界卡）停止新申辦",
+      "summary": "既有卡友權益維持至卡片效期屆滿（2026 國內外 1% 無上限）。"
+    },
+    {
+      "id": "evt-2026-09-hncb-dreammall-end",
+      "date": "2026-09-30",
+      "category": "discontinued",
+      "severity": "medium",
+      "bank_ids": ["hncb"],
+      "title": "華南夢時代聯名卡（icash 無限卡）終止發行",
+      "summary": "自 2026/10/01 起更名改適用「熊 Q 卡」權益，原無限卡專屬旅遊禮遇終止。"
+    },
+    {
+      "id": "evt-2026-09-ctbc-marriott-launch",
+      "date": "2026-09-01",
+      "category": "new_card",
+      "severity": "major",
+      "bank_ids": ["ctbc"],
+      "title": "中國信託上市「萬豪旅享家聯名卡」鼎尊無限卡／無限卡",
+      "summary": "鼎尊無限卡（正卡 NT$22,000，限量版首年 NT$36,000）與無限卡（NT$6,600）登場，海外貴賓室結合 Priority Pass。"
+    },
+    {
+      "id": "evt-2026-07-hsbc-premier-upgrade",
+      "date": "2026-07-01",
+      "category": "benefit_change",
+      "severity": "medium",
+      "bank_ids": ["hsbc"],
+      "title": "滙豐卓越理財信用卡升級 Mastercard 世界卡金屬卡",
+      "summary": "卡名未含「世界」二字，但已正式升級為 Mastercard 世界卡等級，服務卓越理財／尊尚客戶。"
+    },
+    {
+      "id": "evt-2026-07-tbb-fuqi-launch",
+      "date": "2026-07-01",
+      "category": "new_card",
+      "severity": "major",
+      "bank_ids": ["tbb"],
+      "title": "臺灣企銀推出行史首張無限卡「福企無限卡」",
+      "summary": "正卡年費 NT$10,000（首年免，年刷 20 萬免）、國內 0.6%／國外最高 2.5%、免費機接最高 6 趟、PP 貴賓室每人最高 8 次。"
+    },
+    {
+      "id": "evt-2026-05-rakuten-monkeys-world",
+      "date": "2026-05-01",
+      "category": "new_card",
+      "severity": "medium",
+      "bank_ids": ["rakuten-card"],
+      "title": "台灣樂天信用卡推出「樂天桃猿世界卡」",
+      "summary": "獨立法人台灣樂天信用卡（非樂天國際商銀）推出 Mastercard 世界卡，年費 NT$3,880，國內外指定樂天/桃猿通路享 5%。"
+    },
+    {
+      "id": "evt-2026-01-ufirst-rebrand",
+      "date": "2026-01-01",
+      "category": "market_wide",
+      "severity": "major",
+      "bank_ids": ["scsb", "fubon", "cathay", "sinopac", "esun", "ubot", "kgibank", "dbs", "taichung", "sunny", "hncb"],
+      "title": "台灣原龍騰出行貴賓室全面轉型為肯驛「U.First 全球機場貴賓室」",
+      "summary": "舊版龍騰出行 App 虛擬卡停用，主要銀行頂級卡全面銜接至 U.First 電子票卡，超次／攜伴自費多落於 NT$800～NT$900／人次。"
+    },
+    {
+      "id": "evt-2026-01-fubon-legacy-stop",
+      "date": "2026-01-01",
+      "category": "discontinued",
+      "severity": "medium",
+      "bank_ids": ["fubon"],
+      "title": "台北富邦停止受理一般「富邦世界卡／富邦無限卡」新申辦",
+      "summary": "既有卡友維持使用與權益（載於 imperial.pdf）；新申辦轉向 IMPERIAL 尊御世界卡或 Costco 世界卡。"
+    },
+    {
+      "id": "evt-2025-04-taishin-global-rename",
+      "date": "2025-04-01",
+      "category": "benefit_change",
+      "severity": "low",
+      "bank_ids": ["taishin"],
+      "title": "台新「亞洲無限卡」全面升級更名為「台新環球無限卡」",
+      "summary": "正卡 NT$30,000（可用 18,000 點台新 Point 全額折抵），享台灣與海外 PP 貴賓室不限次數免費。"
+    }
+  ]
+}

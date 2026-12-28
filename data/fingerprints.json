@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "description": "HTTP ETag / Last-Modified 與四區段 SHA-256 指紋快取，用於實現無異動 0 Token 更新",
+  "urls": {}
+}

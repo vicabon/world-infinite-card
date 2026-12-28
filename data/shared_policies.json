@@ -1,0 +1,113 @@
+{
+  "version": "2026.12",
+  "policies": [
+    {
+      "id": "tcb-pp-transfer-2026",
+      "bank_id": "tcb",
+      "title": "合作金庫 2026 頂級卡機場接送與 PP 貴賓室共用細則",
+      "effective_period": { "from": "2026-01-01", "to": "2026-12-31" },
+      "airport_transfer_policy": "肯驛國際預約（提前 3 工作天，連假 7 工作天）；未達門檻或超次適用卡友自費優惠價（各區精確價目待爬取確認）；七人座約 +NT$200–300 起、夜間（23:00–06:00）+NT$200。",
+      "airport_lounge_policy": "合作 Priority Pass 實體卡（出國前 2 週申請；製卡費 NT$250，前 6 個月消費滿 NT$20,000 免收）。免費限本人；未達門檻、超次或攜伴一律 NT$900／人次。",
+      "source_url": "https://www.youfirst.com.tw/tcb/"
+    },
+    {
+      "id": "firstbank-pp-transfer-2026",
+      "bank_id": "firstbank",
+      "title": "第一銀行世界卡 2026 機場接送與 PP 貴賓室細則",
+      "effective_period": { "from": "2026-01-01", "to": "2026-12-31" },
+      "airport_transfer_policy": "未達門檻或超次享合約車商（和雲／全鋒）定價 4 折（春節 75 折，各區金額待爬取確認）；夜間（23:00–06:00）+NT$200、升等七人座／進口車 +NT$300（GLORY+ 高資產客戶免升等費）、安全座椅 +NT$300。",
+      "airport_lounge_policy": "Priority Pass 實體卡（須提前 7 工作天申請）；未達門檻／超次約 NT$900／次（或紅利 15,000 點換 1 次）；攜伴 US$29／人次。",
+      "source_url": "https://card.firstbank.com.tw"
+    },
+    {
+      "id": "chb-top-cards-2026",
+      "bank_id": "chb",
+      "title": "彰化銀行 115 年三張頂級卡歸戶合併共用權益池",
+      "effective_period": { "from": "2026-01-01", "to": "2026-12-31" },
+      "airport_transfer_policy": "三張頂級卡歸戶合併計算；基本最高 2 次（前 6 月單筆機票/團費滿 NT$25,000 換 1 次、50,000 換 2 次）＋累計一般消費每滿 NT$20 萬加贈 1 次（上限 +4 次，合計最高 6 次）。全鋒自費：雙北⇄松機 NT$700、雙北⇄桃機 NT$880、桃園⇄桃機 NT$700、台中⇄清泉崗 NT$700、台中⇄桃機 NT$2,000、高雄⇄小港 NT$700、高雄⇄桃機 NT$5,900；肯驛自費：雙北⇄桃機 NT$950、台中⇄清泉崗 NT$800、高雄⇄小港 NT$800、高雄⇄桃機 NT$5,500。7 人座 +NT$200、進口車 +NT$300、安全座椅 +NT$300、春節 +NT$200 起。",
+      "airport_lounge_policy": "環亞機場貴賓室／東方宇逸貴賓室（無龍騰／PP）；三卡歸戶合併基本 2 人次＋消費每滿 20 萬加贈 1 人次（上限 +4 人次，總歸戶上限 4 或 6 次待覆核 115 年 PDF）；紅利 15,000 點換 1 次。未符資格／超次／攜伴一律 NT$900／人次。",
+      "source_url": "https://www.bankchb.com/frontend/mashup.jsp?funcId=15dAl50f15"
+    },
+    {
+      "id": "megabank-top-2026",
+      "bank_id": "megabank",
+      "title": "兆豐銀行 115 年頂級卡機場接送與貴賓室共用池",
+      "effective_period": { "from": "2026-01-01", "to": "2026-12-31" },
+      "airport_transfer_policy": "正附卡歸戶合併，與貴賓室額度共用（1 次接送＝2 次貴賓室）；前年度一般消費滿 NT$30 萬獲 1 組、當年度滿 NT$30 萬再獲 1 組且前 6 月單筆機票/團費滿 NT$20,000（最高 2 次接送）；亦可紅利 13,000 點兌換 1 次無上限。未符資格／超次收 NT$1,500／單趟。",
+      "airport_lounge_policy": "台灣環亞、東方宇逸、國內機場餐廳及海外環亞；與接送共用額度（最高 4 次），亦可紅利 8,000 點換 1 次無上限。未符資格／超次／攜伴：台灣環亞／東方宇逸／餐廳 NT$900／人次；海外環亞 NT$1,000／人次。",
+      "source_url": "https://www.megabank.com.tw/personal/credit-card/event/discount-detail/rex/2026h2topcardcloud"
+    },
+    {
+      "id": "ubot-top-lounge-transfer-2026",
+      "bank_id": "ubot",
+      "title": "聯邦銀行 2026 頂級卡 U.First 貴賓室與機場接送共通規則",
+      "effective_period": { "from": "2026-01-01", "to": "2026-12-31" },
+      "airport_transfer_policy": "共通消費門檻二擇一：前 1 年一般消費每滿 NT$30 萬，或前 3 月累計每滿 NT$10 萬（M 世界卡例外）。自費卡友優惠價（格上等）：雙北⇄松機約 NT$1,000 起、雙北／桃園⇄桃機約 NT$1,000–1,200 起；夜間（22:00–07:00）+NT$300、七人座 +NT$300、進口車 +NT$500、安全座椅 +NT$300、加點 +NT$300。",
+      "airport_lounge_policy": "2026/01/01 起全面由肯驛 U.First 取代 PP 卡；共通門檻二擇一：前 3 月刷機票／團費滿 NT$20,000，或前 1 年消費滿 NT$15 萬。未達門檻／超次／攜伴一律 NT$850／人次。",
+      "source_url": "https://card.ubot.com.tw/Card"
+    },
+    {
+      "id": "feib-lounge-2026",
+      "bank_id": "feib",
+      "title": "遠東商銀 2026 貴賓室共用標準（2027/01 停辦 PP 新申辦）",
+      "effective_period": { "from": "2026-01-01", "to": "2026-12-31" },
+      "airport_transfer_policy": "未達門檻或超次預約依遠銀約定收費（多為 NT$1,200／趟或 NT$950–1,200／趟）。",
+      "airport_lounge_policy": "合作 Priority Pass／U.FIRST（2027/01/01 起終止 PP 卡新申辦）；未達門檻／超次／攜伴一律 US$27／人次。",
+      "source_url": "https://www.feib.com.tw/creditcard"
+    },
+    {
+      "id": "sinopac-ufirst-transfer-2026",
+      "bank_id": "sinopac",
+      "title": "永豐銀行 2026 世界／無限卡機場接送與 U.First 共通規則",
+      "effective_period": { "from": "2026-01-01", "to": "2026-12-31" },
+      "airport_transfer_policy": "一般連假 +NT$300、春節 +NT$600、夜間（00:00–05:59）約 +NT$200；超次或未達門檻由帳單追收自費車資（精確表待爬取確認）。",
+      "airport_lounge_policy": "U.First 全球貴賓室電子卡（永傳／永富另含台灣環亞）；超次／未達門檻／攜伴一律 NT$900／人次。",
+      "source_url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/card-introduction/all-cards.html"
+    },
+    {
+      "id": "esun-ufirst-2026",
+      "bank_id": "esun",
+      "title": "玉山銀行 2026 頂級卡 U.First 電子卡與接送標準",
+      "effective_period": { "from": "2026-01-01", "to": "2026-12-31" },
+      "airport_transfer_policy": "一般／登峰／菁英：前 60 天消費含機票/團費滿 NT$30,000 或前 180 天滿 NT$20 萬；私銀／極致理財：近 1 期帳單任 1 筆一般消費。超次透過和運／格上／LINE GO 享自費優惠價（價目表待爬取確認）。",
+      "airport_lounge_policy": "全線整合至玉山 Wallet 申請 U.First 電子票卡（效期 3 年）；未達門檻／超次／攜伴（含 2 歲以上兒童）一律 NT$900／人次，或玉山 e point 800 點折抵。",
+      "source_url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro"
+    },
+    {
+      "id": "ctbc-dingji-pool-2026",
+      "bank_id": "ctbc",
+      "title": "中國信託 2026 鼎極卡歸戶合併權益池與共通收費標準",
+      "effective_period": { "from": "2026-01-01", "to": "2026-12-31" },
+      "airport_transfer_policy": "共通消費門檻三擇一：前 1 月帳單新增滿 NT$20,000、前 3 月累計滿 NT$100,000 或前 12 月累計滿 NT$600,000。歸戶合併池每戶每年 2 次；超次／追收依和運／格上車隊原價約 NT$800–1,200+／趟。",
+      "airport_lounge_policy": "台灣環亞／東方宇逸／高雄南苑；歸戶合併池每戶每年 4 次。超次／未達門檻／攜伴（2 歲以上計費）：國內 NT$800／人次、海外環亞及萬豪海外 PP NT$900／人次；華航自營貴賓室攜伴 NT$1,500／人次。",
+      "source_url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_card_topcard.html"
+    },
+    {
+      "id": "dbs-ufirst-transfer-2026",
+      "bank_id": "dbs",
+      "title": "星展銀行 2026 肯驛 U.First 機場接送與貴賓室共通標準",
+      "effective_period": { "from": "2026-01-01", "to": "2026-12-31" },
+      "airport_transfer_policy": "偏遠跨區 +NT$200–500、夜間（00:00–05:00）+NT$200（中國 +NT$1,000）、春節/連假 +NT$300、待時 NT$300/hr、24 小時內取消視同已用；超次依肯驛自費報價。",
+      "airport_lounge_policy": "U.First（龍騰體系含合作餐廳套餐）；超額攜伴／自費 NT$850／人次；實體卡製卡費 NT$170、掛失 NT$300。",
+      "source_url": "https://www.dbs.com.tw/personal-zh/cards/credit-cards.html"
+    },
+    {
+      "id": "taishin-lounge-2026",
+      "bank_id": "taishin",
+      "title": "台新銀行 2026 頂級卡機場貴賓室與接送共通標準",
+      "effective_period": { "from": "2026-01-01", "to": "2026-12-31" },
+      "airport_transfer_policy": "超次或未達門檻改以台新特約車隊（全鋒／肯驛／格上）自費報價扣款。",
+      "airport_lounge_policy": "台灣環亞／東方宇逸／海外環亞：不符門檻／超次／攜伴約 NT$900–1,000／人次（次月帳單計收）；環球無限卡持 PP 卡進台灣境內或海外攜伴 NT$1,000／人次。",
+      "source_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/"
+    },
+    {
+      "id": "skbank-2026-transition",
+      "bank_id": "skbank",
+      "title": "新光銀行 2026/03/01 新門檻與 2027/01/01 併入台新過渡辦法",
+      "effective_period": { "from": "2026-03-01", "to": "2026-12-31" },
+      "airport_transfer_policy": "使用日前 6 個月內刷國際線機票或國外團費合計達 NT$30,000 以上；未符條件或超次處理費 NT$1,800／趟；24 小時內取消視同已使用。",
+      "airport_lounge_policy": "Priority Pass 實體卡（須出國前 14 工作天申請）；使用前 6 個月刷機票/團費合計達 NT$30,000。超次／攜伴／未符門檻一律 NT$900／人次。",
+      "source_url": "https://www.skbank.com.tw"
+    }
+  ]
+}
