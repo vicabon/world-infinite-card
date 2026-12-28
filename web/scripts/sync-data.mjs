@@ -1,4 +1,4 @@
-import { cpSync, existsSync, mkdirSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, rmSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -11,5 +11,9 @@ if (!existsSync(srcDir)) {
 }
 
 mkdirSync(dstDir, { recursive: true });
-cpSync(srcDir, dstDir, { recursive: true });
+// The browser needs only these public datasets.
+rmSync(resolve(dstDir, "fingerprints.json"), { force: true });
+for (const file of ["banks", "cards", "shared_policies", "network_baselines", "changelog", "health"]) {
+  copyFileSync(resolve(srcDir, `${file}.json`), resolve(dstDir, `${file}.json`));
+}
 console.log(`[sync-data] Synced ${srcDir} -> ${dstDir}`);

@@ -11,7 +11,7 @@ interface CompareModalProps {
 export function CompareModal({ cards, onClose, onRemove }: CompareModalProps) {
   if (cards.length === 0) return null;
 
-  const minFee = Math.min(...cards.map((c) => c.annual_fee.primary_twd));
+  const minFee = Math.min(...cards.filter((c) => c.annual_fee.waivable).map((c) => c.annual_fee.primary_twd));
   const maxDomCb = Math.max(...cards.map((c) => (c.cashback.has_cashback ? c.cashback.domestic_rate_pct ?? -1 : -1)));
   const maxOvsCb = Math.max(...cards.map((c) => (c.cashback.has_cashback ? c.cashback.overseas_rate_pct ?? -1 : -1)));
   const maxTrips = Math.max(...cards.map((c) => c.airport_transfer.free_trips_per_year_max ?? 0));
@@ -78,12 +78,16 @@ export function CompareModal({ cards, onClose, onRemove }: CompareModalProps) {
                 {cards.map((c) => (
                   <td
                     key={c.id}
-                    className={`px-3 py-3 ${cellHighlight(c.annual_fee.primary_twd === minFee)}`}
+                    className={`px-3 py-3 ${cellHighlight(c.annual_fee.waivable && c.annual_fee.primary_twd === minFee)}`}
                   >
-                    {formatTwd(c.annual_fee.primary_twd)}
-                    <div className="mt-0.5 text-[11px] opacity-75">
-                      附卡 {formatTwd(c.annual_fee.supplementary_twd)}
-                    </div>
+                    {c.annual_fee.waivable && (
+                      <>
+                        {formatTwd(c.annual_fee.primary_twd)}
+                        <div className="mt-0.5 text-[11px] opacity-75">
+                          附卡 {formatTwd(c.annual_fee.supplementary_twd)}
+                        </div>
+                      </>
+                    )}
                   </td>
                 ))}
               </tr>
@@ -91,7 +95,7 @@ export function CompareModal({ cards, onClose, onRemove }: CompareModalProps) {
                 <td className="py-3 pr-3 font-semibold text-slate-600 dark:text-slate-300">減免／免年費標準</td>
                 {cards.map((c) => (
                   <td key={c.id} className="px-3 py-3">
-                    {c.annual_fee.waivable ? (
+                    {c.annual_fee.waivable && (
                       <>
                         <span className="font-semibold text-emerald-700 dark:text-emerald-300">
                           可減免
@@ -102,8 +106,6 @@ export function CompareModal({ cards, onClose, onRemove }: CompareModalProps) {
                           </p>
                         )}
                       </>
-                    ) : (
-                      <span className="font-semibold text-rose-700 dark:text-rose-300">不可減免</span>
                     )}
                   </td>
                 ))}

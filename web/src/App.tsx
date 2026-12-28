@@ -30,6 +30,7 @@ import { ManualUpdateModal } from "./components/ManualUpdateModal";
 import { CalculatorTab } from "./components/CalculatorTab";
 import { BanksTab } from "./components/BanksTab";
 import { ChangelogTab } from "./components/ChangelogTab";
+import { cardForAirportDate, taipeiDate } from "./utils/airportDate";
 import { InclusionBadge, NetworkBadge, StatusBadge, formatTwd } from "./components/Badges";
 
 type MainTab = "cards" | "calculator" | "banks" | "changelog";
@@ -59,6 +60,7 @@ export default function App() {
 
   // Filters
   const [query, setQuery] = useState("");
+  const [airportDate, setAirportDate] = useState(taipeiDate);
   const [selectedBankId, setSelectedBankId] = useState<string>("ALL");
   const [networkFilter, setNetworkFilter] = useState<"ALL" | "Visa" | "Mastercard">("ALL");
   const [sortBy, setSortBy] = useState<SortKey>("default");
@@ -123,10 +125,15 @@ export default function App() {
       .catch((err) => setLoadError(String(err)));
   }, []);
 
+  const datedCards = useMemo(
+    () => data?.cards.map((card) => cardForAirportDate(card, airportDate)) ?? [],
+    [data, airportDate],
+  );
+
   const filteredCards = useMemo(() => {
     if (!data) return [];
     const q = query.trim().toLowerCase();
-    const list = data.cards.filter((c) => {
+    const list = datedCards.filter((c) => {
       if (selectedBankId !== "ALL" && c.bank_id !== selectedBankId) return false;
       if (networkFilter !== "ALL" && c.network !== networkFilter) return false;
 
@@ -208,6 +215,7 @@ export default function App() {
     return sorted;
   }, [
     data,
+    datedCards,
     query,
     selectedBankId,
     networkFilter,
@@ -225,11 +233,10 @@ export default function App() {
   ]);
 
   const compareCards = useMemo(() => {
-    if (!data) return [];
     return compareIds
-      .map((id) => data.cards.find((c) => c.id === id))
+      .map((id) => datedCards.find((c) => c.id === id))
       .filter((c): c is CardRecord => Boolean(c));
-  }, [data, compareIds]);
+  }, [datedCards, compareIds]);
 
   const toggleCompare = (id: string) => {
     setCompareIds((prev) => {
@@ -241,6 +248,7 @@ export default function App() {
 
   const resetFilters = () => {
     setQuery("");
+    setAirportDate(taipeiDate());
     setSelectedBankId("ALL");
     setNetworkFilter("ALL");
     setOnlyWaivable(false);
@@ -285,7 +293,7 @@ export default function App() {
                 台灣頂級卡雷達
               </h1>
               <p className="text-[11px] text-slate-500 dark:text-slate-400">
-                37 家銀行世界卡・無限卡全覽｜2026–2027 最新權益
+                37 家銀行世界卡與無限卡比較
               </p>
             </div>
           </div>
@@ -419,6 +427,15 @@ export default function App() {
                     {f.label}
                   </button>
                 ))}
+                <label className="inline-flex items-center gap-2 text-slate-600 dark:text-slate-300">
+                  機場權益使用日
+                  <input
+                    type="date"
+                    value={airportDate}
+                    onChange={(event) => setAirportDate(event.target.value || taipeiDate())}
+                    className="rounded-lg border border-slate-200 bg-white px-2 py-1 dark:border-slate-700 dark:bg-obsidian-950"
+                  />
+                </label>
                 <button
                   type="button"
                   onClick={resetFilters}
@@ -571,16 +588,15 @@ export default function App() {
                           </div>
                         </td>
                         <td className="px-3 py-3">
-                          <div className="font-bold">{formatTwd(c.annual_fee.primary_twd)}</div>
-                          {c.annual_fee.waivable ? (
-                            <div className="text-[11px] text-emerald-700 dark:text-emerald-300">
-                              可減免
-                              {c.annual_fee.min_spend_to_waive_twd
-                                ? `（滿 ${(c.annual_fee.min_spend_to_waive_twd / 10000).toLocaleString()} 萬）`
-                                : ""}
-                            </div>
-                          ) : (
-                            <div className="text-[11px] text-rose-600 dark:text-rose-400">不可減免</div>
+                          {c.annual_fee.waivable && (
+                            <>
+                              <div className="font-bold">{formatTwd(c.annual_fee.primary_twd)}</div>
+                              <div className="text-[11px] text-emerald-700 dark:text-emerald-300">
+                                {c.annual_fee.min_spend_to_waive_twd
+                                  ? `續年消費滿 ${(c.annual_fee.min_spend_to_waive_twd / 10000).toLocaleString()} 萬`
+                                  : c.annual_fee.first_year_free ? "首年免年費" : "可減免"}
+                              </div>
+                            </>
                           )}
                         </td>
                         <td className="px-3 py-3">
@@ -631,7 +647,7 @@ export default function App() {
         )}
 
         {tab === "calculator" && (
-          <CalculatorTab cards={data.cards} onOpenDetail={setDetailCard} />
+          <CalculatorTab cards={datedCards} onOpenDetail={setDetailCard} />
         )}
 
         {tab === "banks" && (
@@ -674,7 +690,7 @@ export default function App() {
 
       {/* Drawers & Modals */}
       <CardDetailDrawer
-        card={detailCard}
+        card={datedCards.find((card) => card.id === detailCard?.id) ?? null}
         policies={data.policies}
         baselines={data.baselines}
         showAltRewards={showAltRewards}
@@ -691,7 +707,6 @@ export default function App() {
 
       <ManualUpdateModal
         open={updateModalOpen}
-        banks={data.banks}
         onClose={() => setUpdateModalOpen(false)}
       />
     </div>

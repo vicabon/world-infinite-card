@@ -1,131 +1,84 @@
-name: Update Credit Card Data (Zero-Token First)
+name: Update Credit Card Data (0 AI tokens)
 
 on:
   schedule:
-    # 台灣時間每月 2 日與 16 日凌晨 02:00（UTC 前一日 18:00）
-    - cron: "0 18 1,15 * *"
-    # 年度權益改版尖峰（台灣時間 1/2–1/4 與 7/2–7/4 凌晨 02:00）
-    - cron: "0 18 1,2,3 1,7 *"
+    # Weekly on Monday 07:17 Taipei, plus daily in December and January.
+    - cron: "17 23 * 2-11 0"
+    - cron: "17 23 * 12,1 *"
   workflow_dispatch:
     inputs:
       scope:
-        description: "更新範圍"
-        required: true
+        description: 更新範圍
         type: choice
-        default: "all_tier_a"
+        default: all
         options:
-          - all_tier_a
+          - all
           - single_bank
-          - network_baselines
           - discover_tier_b
+          - network_baselines
           - validate_only
       bank_id:
-        description: "指定銀行 ID（當 scope=single_bank 時必填，例如 esun、ctbc、taishin）"
-        required: false
+        description: 單一銀行的 ID，例如 tbb、esun、ctbc
         type: string
-        default: ""
-      llm_mode:
-        description: "LLM 使用模式（預設零 Token 優先）"
-        required: true
-        type: choice
-        default: "auto_free"
-        options:
-          - auto_free
-          - deterministic_only
-          - force_reparse
-      publish_mode:
-        description: "異動發布方式"
-        required: true
-        type: choice
-        default: "auto_commit"
-        options:
-          - auto_commit
-          - create_pr
-
-permissions:
-  contents: write
-  pull-requests: write
-  issues: write
 
 concurrency:
-  group: "data-update"
+  group: world-infinite-card-update
   cancel-in-progress: false
 
 jobs:
   update:
+    if: github.ref == 'refs/heads/codex'
     runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
-          ref: gemini
-
-      - name: Setup Python
-        uses: actions/setup-python@v5
+          ref: codex
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Install optional parser accelerators (HTML/PDF)
-        run: pip install -r scraper/requirements.txt
-
-      - name: Run zero-token-first update pipeline
+      - run: pip install -r scraper/requirements.txt
+      - name: Check official sources
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-        run: |
-          SCOPE="${{ inputs.scope || 'all_tier_a' }}"
-          LLM_MODE="${{ inputs.llm_mode || 'auto_free' }}"
-          BANK_ARG=""
-          if [ "$SCOPE" = "single_bank" ] && [ -n "${{ inputs.bank_id }}" ]; then
-            BANK_ARG="--bank ${{ inputs.bank_id }}"
-          fi
-          python3 scraper/run_update.py --scope "$SCOPE" $BANK_ARG --llm-mode "$LLM_MODE"
-
-      - name: Validate updated JSON datasets
-        run: python3 scraper/validator.py
-
-      - name: Check for pending Zero-API-Key IssueOps diff report
+          UPDATE_SCOPE: ${{ inputs.scope || 'all' }}
+          BANK_ID: ${{ inputs.bank_id }}
+        run: python3 scraper/run_update.py --scope "$UPDATE_SCOPE" --bank "$BANK_ID"
+      - name: Upload source changes for review
         if: always()
-        env:
-          GH_TOKEN: ${{ github.token }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: official-source-review
+          path: scraper/out/
+          if-no-files-found: ignore
+      - name: Validate refreshed data
+        run: python3 scraper/validator.py
+      - name: Commit verified data changes
+        id: commit
         run: |
-          if [ -f scraper/out/pending_diff_issue.md ]; then
-            TITLE="🔔 官網權益異動待確認 ($(date +%Y-%m-%d))"
-            gh issue create --title "$TITLE" --body-file scraper/out/pending_diff_issue.md || true
+          git add data/
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
           fi
+          changed=false
+          if ! git diff --cached --quiet -- data/cards.json data/health.json; then
+            changed=true
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'chore(data): refresh official source checks'
+          git push origin HEAD:refs/heads/codex
+          echo "changed=$changed" >> "$GITHUB_OUTPUT"
 
-      - name: Commit changes (auto_commit)
-        if: ${{ (inputs.publish_mode || 'auto_commit') == 'auto_commit' }}
-        run: |
-          if [ -n "$(git status --porcelain data/)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/
-            git commit -m "chore(data): periodic zero-token-first sync [skip ci]"
-            git push origin HEAD:gemini
-          else
-            echo "No data changes to commit."
-          fi
-
-      - name: Create review PR (create_pr)
-        if: ${{ inputs.publish_mode == 'create_pr' }}
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          if [ -n "$(git status --porcelain data/)" ]; then
-            BRANCH="chore/data-sync-$(date +%Y%m%d%H%M%S)"
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git checkout -b "$BRANCH"
-            git add data/
-            git commit -m "chore(data): automated benefit sync review"
-            git push origin "$BRANCH"
-            gh pr create --title "chore(data): 自動化權益更新審查 ($(date +%Y-%m-%d))" \
-              --body "本 PR 由 GitHub Actions 零 Token 優先引擎產生，請核對數據與原文引述後合併。" \
-              --base gemini --head "$BRANCH"
-          else
-            echo "No data changes for PR."
-          fi
+  deploy:
+    needs: update
+    if: needs.update.outputs.changed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy-pages.yml

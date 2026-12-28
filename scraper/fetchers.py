@@ -14,7 +14,7 @@ import urllib.request
 
 DEFAULT_UA = (
     "WorldInfinityCardMonitor/1.0 "
-    "(+https://github.com/world-infinity-card; polite periodic public-terms checker)"
+    "(+https://github.com/vicabon/world-infinite-card; polite periodic public-terms checker)"
 )
 
 BLOCK_MARKERS = (
@@ -24,6 +24,7 @@ BLOCK_MARKERS = (
     "verify you are human",
     "attention required! | cloudflare",
     "access denied",
+    "the requested url was rejected",
     "robot check",
     "請完成驗證",
     "機器人驗證",

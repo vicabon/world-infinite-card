@@ -32,7 +32,7 @@
       "is_listed_37_bank": true,
       "fetch_mode": "http",
       "urls": [
-        "https://www.bot.com.tw"
+        "https://ecard.bot.com.tw/Pages/Cards/P3.html"
       ]
     },
     {
@@ -52,8 +52,8 @@
       "is_listed_37_bank": true,
       "fetch_mode": "http",
       "urls": [
-        "https://www.tcb-bank.com.tw",
-        "https://www.youfirst.com.tw/tcb/"
+        "https://www.tcb-bank.com.tw/personal-banking/credit-card/discount/event/airport-pickup",
+        "https://www.tcb-bank.com.tw/personal-banking/credit-card/intro/overview/world-card"
       ]
     },
     {
@@ -63,7 +63,10 @@
       "is_listed_37_bank": true,
       "fetch_mode": "http",
       "urls": [
-        "https://card.firstbank.com.tw"
+        "https://card.firstbank.com.tw/sites/card/zh_TW/1565690685886",
+        "https://card.firstbank.com.tw/sites/card/zh_TW/1565690685988",
+        "https://card.firstbank.com.tw/sites/card/zh_TW/1565703774249",
+        "https://card.firstbank.com.tw/sites/card/zh_TW/1565690708058"
       ]
     },
     {
@@ -73,7 +76,8 @@
       "is_listed_37_bank": true,
       "fetch_mode": "http",
       "urls": [
-        "https://www.hncb.com.tw"
+        "https://www.hncb.com.tw/wps/portal/HNCB/card/introduce/othercard/cards_overview",
+        "https://www.hncb.com.tw/wps/portal/HNCB/card/benefit/card/airport_transfer"
       ]
     },
     {
@@ -83,8 +87,10 @@
       "is_listed_37_bank": true,
       "fetch_mode": "http",
       "urls": [
-        "https://www.bankchb.com",
-        "https://www.bankchb.com/frontend/mashup.jsp?funcId=15dAl50f15"
+        "https://www.bankchb.com/frontend/mashup.jsp?funcId=f0f6e5d215",
+        "https://www.bankchb.com/frontend/mashup.jsp?funcId=1b99b30a15",
+        "https://www.bankchb.com/frontend/mashup.jsp?funcId=a681c43c15",
+        "https://www.bankchb.com/frontend/mashup.jsp?funcId=5772c5c115"
       ]
     },
     {
@@ -94,9 +100,10 @@
       "is_listed_37_bank": true,
       "fetch_mode": "http",
       "urls": [
-        "https://www.megabank.com.tw/personal/credit-card/card/world-card",
-        "https://www.megabank.com.tw/personal/credit-card/card/infinite",
-        "https://www.megabank.com.tw/personal/credit-card/event/discount-detail/rex/2026h2topcardcloud"
+        "https://www.megabank.com.tw/personal/credit-card/card/overview/world",
+        "https://www.megabank.com.tw/personal/credit-card/card/overview/infinite",
+        "https://www.megabank.com.tw/personal/credit-card/rights/pick-up-service",
+        "https://www.megabank.com.tw/personal/credit-card/rights/vip-lounge"
       ]
     },
     {
@@ -106,7 +113,10 @@
       "is_listed_37_bank": true,
       "fetch_mode": "http",
       "urls": [
-        "https://www.tbb.com.tw/zh-tw/personal/cards"
+        "https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/visa-infinite-creditcard",
+        "https://www.tbb.com.tw/zh-tw/personal/cards/rights-services/benefits/airport-vip",
+        "https://www.tbb.com.tw/zh-tw/personal/cards/rights-services/benefits/airport-pickup",
+        "https://www.tbb.com.tw/zh-tw/personal/cards/rights-services/rates-fees"
       ]
     },
     {
@@ -116,9 +126,9 @@
       "is_listed_37_bank": true,
       "fetch_mode": "http",
       "urls": [
-        "https://www.scsb.com.tw/content/card/card_01.html",
-        "https://www.scsb.com.tw/content/card/card_03_01.html",
-        "https://www.scsb.com.tw/content/card/card_03_02.html"
+        "https://www.scsb.com.tw/content/card/card03.html",
+        "https://www.scsb.com.tw/content/card/card03_i.html",
+        "https://www.scsb.com.tw/content/card/card04_e.html"
       ]
     },
     {
@@ -128,8 +138,7 @@
       "is_listed_37_bank": true,
       "fetch_mode": "http",
       "urls": [
-        "https://www.fubon.com/banking/personal/credit_card/all_card/all_card.htm",
-        "https://www.fubon.com/bank/creditcard/member_rights/imperial.pdf"
+        "https://www.fubon.com/banking/personal/credit_card/all_card/imperial/imperial.htm"
       ]
     },
     {
@@ -139,7 +148,8 @@
       "is_listed_37_bank": true,
       "fetch_mode": "playwright",
       "urls": [
-        "https://www.cathaybk.com.tw/cathaybk/personal/product/credit-card/cards/"
+        "https://www.cathaybk.com.tw/cathaybk/personal/credit-card/cards/choose-card-s1/?a=1",
+        "https://www.cathaybk.com.tw/cathaybk/promo/edm/credit-card/rights/worldcard2027/index.html"
       ]
     },
     {
@@ -185,9 +195,10 @@
       "is_listed_37_bank": true,
       "fetch_mode": "http",
       "urls": [
-        "https://www.hsbc.com.tw/credit-cards/products/",
-        "https://www.hsbc.com.tw/credit-cards/products/infinite-travel/",
-        "https://www.hsbc.com.tw/credit-cards/products/premier/"
+        "https://www.hsbc.com.tw/credit-cards/products/travel/visa-infinite/",
+        "https://www.hsbc.com.tw/credit-cards/products/premier/",
+        "https://www.hsbc.com.tw/credit-cards/benefits/airport-transfer/",
+        "https://www.hsbc.com.tw/credit-cards/benefits/lounge-services/"
       ]
     },
     {
@@ -235,7 +246,9 @@
       "tier": "C",
       "is_listed_37_bank": true,
       "fetch_mode": "http",
-      "urls": []
+      "urls": [
+        "https://www.taipeistarbank.com.tw"
+      ]
     },
     {
       "bank_id": "hwatai",
@@ -244,7 +257,7 @@
       "is_listed_37_bank": true,
       "fetch_mode": "http",
       "urls": [
-        "https://www.hwataibank.com.tw/?page_id=30"
+        "https://www.hwataibank.com.tw/home02/home02-07/"
       ]
     },
     {
@@ -264,8 +277,8 @@
       "is_listed_37_bank": true,
       "fetch_mode": "http",
       "urls": [
-        "https://www.sunnybank.com.tw/crdcard/card_overview.html",
-        "https://www.sunnybank.com.tw/creditcard/wcardinfo/theme/index.htm"
+        "https://ccas.sunnybank.com.tw/SelectCard",
+        "https://www.sunnybank.com.tw/creditcard/wcardinfo/"
       ]
     },
     {
@@ -274,7 +287,9 @@
       "tier": "C",
       "is_listed_37_bank": true,
       "fetch_mode": "http",
-      "urls": []
+      "urls": [
+        "https://www.bop.com.tw"
+      ]
     },
     {
       "bank_id": "ubot",
@@ -283,8 +298,8 @@
       "is_listed_37_bank": true,
       "fetch_mode": "http",
       "urls": [
-        "https://card.ubot.com.tw/Card",
-        "https://activity.ubot.com.tw/MWorldcard/"
+        "https://activity.ubot.com.tw/aws_act/2026/ubworld/index.htm",
+        "https://activity.ubot.com.tw/BreezeDiamond/index.htm"
       ]
     },
     {
@@ -314,10 +329,8 @@
       "is_listed_37_bank": true,
       "fetch_mode": "http",
       "urls": [
-        "https://bank.sinopac.com/sinopacBT/personal/credit-card/card-introduction/all-cards.html",
-        "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bank-card/sinopac-ycs-card.html",
-        "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bank-card/sinopac-yfs-card.html",
-        "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bank-card/world-card.html"
+        "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/wealth-unlimite-card.html",
+        "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/WBCH.html"
       ]
     },
     {
@@ -328,8 +341,9 @@
       "fetch_mode": "playwright",
       "urls": [
         "https://www.esunbank.com/zh-tw/personal/credit-card/intro",
-        "https://www.esunbank.com/zh-tw/personal/credit-card/intro/world-card/world",
-        "https://www.esunbank.com/zh-tw/personal/credit-card/intro/world-card/infinite"
+        "https://www.esunbank.com/zh-tw/personal/credit-card/intro/world-card/WORLD",
+        "https://www.esunbank.com/zh-tw/personal/credit-card/intro/world-card/infinite-card",
+        "https://www.esunbank.com/zh-tw/personal/credit-card/intro/co-branded-card/starlux-card"
       ]
     },
     {
@@ -339,7 +353,9 @@
       "is_listed_37_bank": true,
       "fetch_mode": "playwright",
       "urls": [
-        "https://www.kgibank.com.tw/zh-tw/personal/credit-card/all-cards"
+        "https://www.kgibank.com.tw/zh-tw/personal/credit-card/list",
+        "https://www.kgibank.com.tw/zh-tw/personal/credit-card/airporttransfer",
+        "https://www.kgibank.com.tw/zh-tw/personal/credit-card/viproom"
       ]
     },
     {
@@ -349,11 +365,9 @@
       "is_listed_37_bank": true,
       "fetch_mode": "http",
       "urls": [
-        "https://www.dbs.com.tw/personal-zh/cards/credit-cards.html",
+        "https://www.dbs.com.tw/personal-zh/cards/",
         "https://www.dbs.com.tw/personal-zh/cards/travel_world_elite/index.html",
-        "https://www.dbs.com.tw/personal-zh/cards/travelworld/index.html",
-        "https://www.dbs.com.tw/personal-zh/cards/dbs_Insignia/index.html",
-        "https://www.dbs.com.tw/personal-zh/cards/dbs_Vantage/index.html"
+        "https://www.dbs.com.tw/personal-zh/cards/infinite/index.html"
       ]
     },
     {
@@ -363,7 +377,10 @@
       "is_listed_37_bank": true,
       "fetch_mode": "playwright",
       "urls": [
-        "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/"
+        "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg007/card001/",
+        "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg014/card0001/",
+        "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg045/card001/",
+        "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/index.html"
       ]
     },
     {
@@ -373,9 +390,8 @@
       "is_listed_37_bank": true,
       "fetch_mode": "playwright",
       "urls": [
-        "https://www.ctbcbank.com/twrbo/zh_tw/cc_index.html",
-        "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_card_topcard.html",
-        "https://mkt.ctbcbank.com/long/creditcard/Marriott/index.html"
+        "https://www.ctbcbank.com/content/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/B_Top.html",
+        "https://mkt.ctbcbank.com/long/creditcard/2026_annual_rights/index.html"
       ]
     },
     {
@@ -385,7 +401,7 @@
       "is_listed_37_bank": true,
       "fetch_mode": "http",
       "urls": [
-        "https://www.nextbank.com.tw/card"
+        "https://www.nextbank.com.tw/product/card"
       ]
     },
     {
@@ -404,7 +420,9 @@
       "tier": "C",
       "is_listed_37_bank": true,
       "fetch_mode": "http",
-      "urls": []
+      "urls": [
+        "https://www.rakuten-bank.com.tw"
+      ]
     },
     {
       "bank_id": "rakuten-card",

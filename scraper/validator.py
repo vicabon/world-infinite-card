@@ -2,6 +2,7 @@
 """Strict schema, foreign-key, invariant, and anti-shrinkage validator for data/*.json."""
 from __future__ import annotations
 
+from datetime import date
 import json
 from pathlib import Path
 import sys
@@ -20,6 +21,14 @@ VALID_INCLUSION_TAGS = {"standard", "debit_infinite", "tier_equivalent", "indepe
 def _load(name: str) -> Dict[str, Any]:
     with open(DATA_DIR / name, encoding="utf-8") as f:
         return json.load(f)
+
+
+def _valid_period(period: dict) -> bool:
+    try:
+        start, end = period["from"], period["to"]
+        return date.fromisoformat(start).isoformat() == start and date.fromisoformat(end).isoformat() == end and start <= end
+    except (KeyError, TypeError, ValueError):
+        return False
 
 
 def validate_all(data_dir: Path = DATA_DIR, previous_card_count: Optional[int] = None) -> List[str]:
@@ -124,8 +133,24 @@ def validate_all(data_dir: Path = DATA_DIR, previous_card_count: Optional[int] =
 
         # Effective period check
         ep = c.get("effective_period", {})
-        if ep.get("from") and ep.get("to") and ep["to"] < ep["from"]:
-            errors.append(f"Card {cid} effective_period.to < from: {ep}")
+        if not _valid_period(ep):
+            errors.append(f"Card {cid} invalid effective_period: {ep}")
+        for benefit in ("transfer", "lounge"):
+            offer = c.get(f"airport_{benefit}", {})
+            baseline = offer.get("period", ep)
+            if not _valid_period(baseline):
+                errors.append(f"Card {cid} invalid airport_{benefit} period")
+                continue
+            periods = [(baseline["from"], baseline["to"])]
+            for version in c.get("airport_versions", {}).get(benefit, []):
+                period = version.get("period", {})
+                if not _valid_period(period) or not version.get("source_url", "").startswith("https://"):
+                    errors.append(f"Card {cid} invalid airport_{benefit} version")
+                    continue
+                periods.append((period["from"], period["to"]))
+            periods.sort()
+            if any(current[0] <= previous[1] for previous, current in zip(periods, periods[1:])):
+                errors.append(f"Card {cid} overlapping airport_{benefit} intervals")
 
         # Foreign keys on transfer & lounge
         tr = c.get("airport_transfer", {})

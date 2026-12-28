@@ -1,6 +1,19 @@
 import { AlertCircle, Armchair, Car, Coins, CreditCard, ExternalLink, Info, ShieldCheck, X } from "lucide-react";
-import type { CardRecord, NetworkBaseline, SharedPolicy } from "../types";
+import type { AirportOffer, CardRecord, NetworkBaseline, SharedPolicy } from "../types";
 import { InclusionBadge, NetworkBadge, StatusBadge, formatTwd } from "./Badges";
+
+function AirportTermsSource({ offer }: { offer: AirportOffer }) {
+  return (
+    <div className="mt-2 flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+      {offer.period && <span>收錄期間 {offer.period.from} 至 {offer.period.to}</span>}
+      {offer.source_url && (
+        <a href={offer.source_url} target="_blank" rel="noreferrer" className="font-semibold text-amber-700 dark:text-gold-300">
+          官網條款 <ExternalLink className="inline h-3 w-3" />
+        </a>
+      )}
+    </div>
+  );
+}
 
 interface CardDetailDrawerProps {
   card: CardRecord | null;
@@ -69,54 +82,43 @@ export function CardDetailDrawer({
             </div>
           )}
 
-          {/* Annual Fee */}
-          <section className="rounded-2xl border border-slate-200 p-4 dark:border-slate-800">
-            <h3 className="flex items-center gap-2 font-bold text-slate-900 dark:text-white">
-              <CreditCard className="h-4 w-4 text-gold-500" /> 年費標準
-            </h3>
-            <div className="mt-2 grid grid-cols-2 gap-3 text-xs">
-              <div>
-                <div className="text-slate-500">正卡年費</div>
-                <div className="text-base font-bold text-slate-900 dark:text-white">
-                  {formatTwd(fee.primary_twd)}
+          {fee.waivable && (
+            <section className="rounded-2xl border border-slate-200 p-4 dark:border-slate-800">
+              <h3 className="flex items-center gap-2 font-bold text-slate-900 dark:text-white">
+                <CreditCard className="h-4 w-4 text-gold-500" /> 年費減免
+              </h3>
+              <div className="mt-2 grid grid-cols-2 gap-3 text-xs">
+                <div>
+                  <div className="text-slate-500">正卡年費</div>
+                  <div className="text-base font-bold text-slate-900 dark:text-white">
+                    {formatTwd(fee.primary_twd)}
+                  </div>
+                </div>
+                <div>
+                  <div className="text-slate-500">附卡年費</div>
+                  <div className="text-base font-bold text-slate-900 dark:text-white">
+                    {formatTwd(fee.supplementary_twd)}
+                  </div>
                 </div>
               </div>
-              <div>
-                <div className="text-slate-500">附卡年費</div>
-                <div className="text-base font-bold text-slate-900 dark:text-white">
-                  {formatTwd(fee.supplementary_twd)}
-                </div>
-              </div>
-            </div>
-            {fee.supplementary_note && (
-              <p className="mt-1.5 text-xs text-slate-500 dark:text-slate-400">
-                附卡說明：{fee.supplementary_note}
-              </p>
-            )}
-            <div className="mt-3 text-xs">
-              <span className="font-semibold text-slate-700 dark:text-slate-300">是否可減免：</span>
-              {fee.waivable ? (
-                <span className="font-semibold text-emerald-700 dark:text-emerald-300">
-                  可減免{fee.first_year_free ? "（首年免年費）" : ""}
-                </span>
-              ) : (
-                <span className="font-semibold text-rose-700 dark:text-rose-300">
-                  不可減免（剛性年費）
-                </span>
+              {fee.supplementary_note && (
+                <p className="mt-1.5 text-xs text-slate-500 dark:text-slate-400">
+                  附卡說明：{fee.supplementary_note}
+                </p>
               )}
-            </div>
-            {fee.waivable && fee.waiver_rules && (
-              <p className="mt-1.5 rounded-lg bg-slate-50 p-2.5 text-xs leading-relaxed text-slate-700 dark:bg-obsidian-850 dark:text-slate-300">
-                <span className="font-semibold">免年費標準：</span>
-                {fee.waiver_rules}
-              </p>
-            )}
-            {fee.renewal_gift_note && (
-              <p className="mt-2 text-xs text-amber-700 dark:text-gold-300">
-                續卡／年費回饋禮：{fee.renewal_gift_note}
-              </p>
-            )}
-          </section>
+              {fee.waiver_rules && (
+                <p className="mt-1.5 rounded-lg bg-slate-50 p-2.5 text-xs leading-relaxed text-slate-700 dark:bg-obsidian-850 dark:text-slate-300">
+                  <span className="font-semibold">免年費減免：</span>
+                  {fee.waiver_rules}
+                </p>
+              )}
+              {fee.renewal_gift_note && (
+                <p className="mt-2 text-xs text-amber-700 dark:text-gold-300">
+                  續卡／年費回饋禮：{fee.renewal_gift_note}
+                </p>
+              )}
+            </section>
+          )}
 
           {/* Cashback (only shown if has_cashback OR alt rewards toggle enabled) */}
           {(cb.has_cashback || (showAltRewards && cb.alt_reward_summary)) && (
@@ -160,6 +162,7 @@ export function CardDetailDrawer({
             <h3 className="flex items-center gap-2 font-bold text-slate-900 dark:text-white">
               <Car className="h-4 w-4 text-sky-500" /> 免費機場接送與收費標準
             </h3>
+            <AirportTermsSource offer={xfer} />
             <dl className="mt-2 space-y-2 text-xs leading-relaxed">
               <div>
                 <dt className="font-semibold text-slate-700 dark:text-slate-300">免費額度</dt>
@@ -188,6 +191,7 @@ export function CardDetailDrawer({
             <h3 className="flex items-center gap-2 font-bold text-slate-900 dark:text-white">
               <Armchair className="h-4 w-4 text-purple-500" /> 免費機場貴賓室與收費標準
             </h3>
+            <AirportTermsSource offer={lg} />
             {lg.lounge_systems.length > 0 && (
               <div className="mt-2 flex flex-wrap gap-1.5">
                 {lg.lounge_systems.map((s) => (
@@ -233,12 +237,12 @@ export function CardDetailDrawer({
                   <div className="font-bold text-slate-800 dark:text-slate-200">
                     共用權益池：{sharedPolicy.title}
                   </div>
-                  <p className="mt-1 leading-relaxed text-slate-600 dark:text-slate-400">
-                    {sharedPolicy.airport_transfer_policy}
-                  </p>
-                  <p className="mt-1 leading-relaxed text-slate-600 dark:text-slate-400">
-                    {sharedPolicy.airport_lounge_policy}
-                  </p>
+                  {xfer.policy_ref === sharedPolicy.id && (
+                    <p className="mt-1 leading-relaxed text-slate-600 dark:text-slate-400">{sharedPolicy.airport_transfer_policy}</p>
+                  )}
+                  {lg.policy_ref === sharedPolicy.id && (
+                    <p className="mt-1 leading-relaxed text-slate-600 dark:text-slate-400">{sharedPolicy.airport_lounge_policy}</p>
+                  )}
                 </div>
               )}
               {baseline && (
@@ -280,7 +284,7 @@ export function CardDetailDrawer({
               <p className="mt-1 italic">「{card.provenance.source_quote}」</p>
             )}
             <div className="mt-1">
-              活動期間：{card.effective_period.from} ～ {card.effective_period.to} ｜ 最後查核：
+              原始資料期間：{card.effective_period.from} ～ {card.effective_period.to} ｜ 最後查核：
               {card.provenance.last_checked_at}
             </div>
           </section>

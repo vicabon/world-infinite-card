@@ -1,13 +1,13 @@
 {
   "version": "2026.12",
-  "last_sync_at": "2026-12-28T12:00:00+08:00",
+  "last_sync_at": "2026-12-28T12:34:45+08:00",
   "listed_banks_count": 37,
   "independent_issuers_count": 1,
   "total_cards": 108,
   "active_cards": 94,
   "tokens_used_last_run": 0,
   "tokens_used_month": 0,
-  "llm_provider_used": "none (initial seed / zero-token)",
+  "llm_provider_used": "none",
   "banks": [
     {
       "bank_id": "bot",
@@ -91,11 +91,11 @@
       "bank_name": "臺灣中小企業銀行",
       "tier": "A",
       "card_count": 1,
-      "status": "needs_pdf_or_table_verify",
-      "last_checked_at": "2026-12-28T12:00:00+08:00",
-      "last_http_status": null,
+      "status": "ok",
+      "last_checked_at": "2026-12-28T12:34:45+08:00",
+      "last_http_status": 200,
       "tokens_used": 0,
-      "message": "初始種子資料源自 2025–2026 官網深度調研；待排程或手動更新進行即時指紋同步。"
+      "message": "來源 4 筆，讀取成功 4 筆"
     },
     {
       "bank_id": "scsb",

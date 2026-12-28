@@ -46,11 +46,16 @@
         "free_trips_per_year_max": 6,
         "free_trips_display": "每年最高 6 次單程（正附卡分計）",
         "eligibility_rules": "使用前 180 天內以本卡刷國外機票全額或 80% 以上團費單筆滿 NT$25,000",
-        "activity_details": "獨家含雙北／桃園⇄松山機場；另年度累積一般消費每滿 NT$250,000 搭單筆滿 25,000 機票/團費加贈 1 次（可跨區）。肯驛預約提前 3 工作天（連假 7 工作天）",
+        "activity_details": "2026 年度方案須在 2026 年 12 月 31 日前完成預約，最晚在 2027 年 2 月 11 日出車。一般提前 3 個工作天預約，指定連假及春節提前 7 個工作天。",
         "paid_fee_summary": "超次／未達門檻享肯驛卡友自費優惠價（各區價目待爬取確認）；另可走 Visa 無限卡組織價 NT$475 起",
         "paid_fee_min_twd": 475,
-        "surcharges_summary": "七人座 +NT$200–300 起、夜間（23:00–06:00）+NT$200",
-        "network_fallback_ref": "visa-infinite-2026"
+        "surcharges_summary": "夜間 NT$200；連假 NT$300；春節 NT$600；安全座椅 NT$300。跨區、偏遠地區按價目表。",
+        "network_fallback_ref": null,
+        "source_url": "https://www.tcb-bank.com.tw/personal-banking/credit-card/discount/event/airport-pickup",
+        "period": {
+          "from": "2026-01-01",
+          "to": "2027-02-11"
+        }
       },
       "airport_lounge": {
         "policy_ref": "tcb-pp-transfer-2026",
@@ -123,11 +128,16 @@
         "free_trips_per_year_max": 2,
         "free_trips_display": "每年最高 2 次單程（滿額最高 +4 次）",
         "eligibility_rules": "使用前 180 天內刷國外機票全額或 80% 團費單筆滿 NT$25,000（不含松山機場）",
-        "activity_details": "年度累積一般消費每滿 NT$250,000 搭單筆滿 25,000 機票/團費加贈 1 次（最多額外 4 次，可跨區）",
+        "activity_details": "2026 年度方案須在 2026 年 12 月 31 日前完成預約，最晚在 2027 年 2 月 11 日出車。一般提前 3 個工作天預約，指定連假及春節提前 7 個工作天。",
         "paid_fee_summary": "肯驛卡友自費優惠價（待爬取確認）；另適用 Mastercard 世界卡組織價 NT$528 起",
         "paid_fee_min_twd": 528,
-        "surcharges_summary": "七人座 +NT$200–300 起、夜間 +NT$200",
-        "network_fallback_ref": "mastercard-world-2026"
+        "surcharges_summary": "夜間 NT$200；連假 NT$300；春節 NT$600；安全座椅 NT$300。跨區、偏遠地區按價目表。",
+        "network_fallback_ref": null,
+        "source_url": "https://www.tcb-bank.com.tw/personal-banking/credit-card/discount/event/airport-pickup",
+        "period": {
+          "from": "2026-01-01",
+          "to": "2027-02-11"
+        }
       },
       "airport_lounge": {
         "policy_ref": "tcb-pp-transfer-2026",
@@ -199,11 +209,16 @@
         "free_trips_per_year_max": 2,
         "free_trips_display": "每年最高 2 次單程（滿額最高 +4 次）",
         "eligibility_rules": "使用前 180 天內刷國外機票全額或 80% 團費單筆滿 NT$25,000（不含松山機場）",
-        "activity_details": "同合作金庫世界卡：每滿 NT$250,000 加贈 1 次（最多額外 4 次）",
+        "activity_details": "2026 年度方案須在 2026 年 12 月 31 日前完成預約，最晚在 2027 年 2 月 11 日出車。一般提前 3 個工作天預約，指定連假及春節提前 7 個工作天。",
         "paid_fee_summary": "肯驛卡友自費優惠價（待爬取確認）；另適用 Mastercard 世界卡組織價 NT$528 起",
         "paid_fee_min_twd": 528,
-        "surcharges_summary": "七人座 +NT$200–300 起、夜間 +NT$200",
-        "network_fallback_ref": "mastercard-world-2026"
+        "surcharges_summary": "夜間 NT$200；連假 NT$300；春節 NT$600；安全座椅 NT$300。跨區、偏遠地區按價目表。",
+        "network_fallback_ref": null,
+        "source_url": "https://www.tcb-bank.com.tw/personal-banking/credit-card/discount/event/airport-pickup",
+        "period": {
+          "from": "2026-01-01",
+          "to": "2027-02-11"
+        }
       },
       "airport_lounge": {
         "policy_ref": "tcb-pp-transfer-2026",
@@ -275,11 +290,16 @@
         "free_trips_per_year_max": 2,
         "free_trips_display": "每年最高 2 次單程（滿額最高 +4 次）",
         "eligibility_rules": "使用前 180 天內刷國外機票全額或 80% 團費單筆滿 NT$25,000（不含松山機場）",
-        "activity_details": "同合作金庫世界卡：每滿 NT$250,000 加贈 1 次（最多額外 4 次）",
+        "activity_details": "2026 年度方案須在 2026 年 12 月 31 日前完成預約，最晚在 2027 年 2 月 11 日出車。一般提前 3 個工作天預約，指定連假及春節提前 7 個工作天。",
         "paid_fee_summary": "肯驛卡友自費優惠價（待爬取確認）；另適用 Visa 無限卡組織價 NT$475 起",
         "paid_fee_min_twd": 475,
-        "surcharges_summary": "七人座 +NT$200–300 起、夜間 +NT$200",
-        "network_fallback_ref": "visa-infinite-2026"
+        "surcharges_summary": "夜間 NT$200；連假 NT$300；春節 NT$600；安全座椅 NT$300。跨區、偏遠地區按價目表。",
+        "network_fallback_ref": null,
+        "source_url": "https://www.tcb-bank.com.tw/personal-banking/credit-card/discount/event/airport-pickup",
+        "period": {
+          "from": "2026-01-01",
+          "to": "2027-02-11"
+        }
       },
       "airport_lounge": {
         "policy_ref": "tcb-pp-transfer-2026",
@@ -319,7 +339,7 @@
       "inclusion_tag": "standard",
       "status": "active",
       "invitation_only": false,
-      "official_url": "https://card.firstbank.com.tw",
+      "official_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690685886",
       "effective_period": {
         "from": "2026-01-01",
         "to": "2026-12-31",
@@ -338,9 +358,9 @@
       "cashback": {
         "has_cashback": true,
         "domestic_rate_pct": null,
-        "overseas_rate_pct": 3.2,
+        "overseas_rate_pct": 2,
         "domestic_summary": null,
-        "overseas_summary": "國外實體外幣消費 3.2% 無上限（含歐洲，排除網購與線上訂房）",
+        "overseas_summary": "2026 海外實體外幣消費 2% 現金回饋，另有紅利點數",
         "caps_and_conditions": "國內一般消費無現金回饋（採紅利每 NT$15=1 點）；國內保費最高 1.4%（高資產客戶最高 1.6%，加碼月上限 NT$5,000）",
         "alt_reward_type": "紅利積點",
         "alt_reward_summary": "國內 NT$15＝1 點（≈0.4%，可換華航／長榮／亞萬哩程）"
@@ -355,7 +375,8 @@
         "paid_fee_summary": "未達門檻／超次享合約車商（和雲／全鋒）定價 4 折（春節 75 折，各區折後金額待爬確認）",
         "paid_fee_min_twd": 528,
         "surcharges_summary": "夜間（23:00–06:00）+NT$200、七人座／進口車 +NT$300（高資產免升等費）、安全座椅 +NT$300",
-        "network_fallback_ref": "mastercard-world-2026"
+        "network_fallback_ref": "mastercard-world-2026",
+        "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565703774249"
       },
       "airport_lounge": {
         "policy_ref": "firstbank-pp-transfer-2026",
@@ -372,17 +393,40 @@
         "paid_fee_domestic_twd": 900,
         "paid_fee_overseas_twd": 900,
         "paid_fee_companion_twd": null,
-        "points_redemption_note": "未達門檻可用紅利 15,000 點兌換 1 次"
+        "points_redemption_note": "未達門檻可用紅利 15,000 點兌換 1 次",
+        "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690708058",
+        "period": {
+          "from": "2026-01-01",
+          "to": "2027-03-31"
+        }
       },
       "needs_crawl_verification": [
-        "合約車商定價 4 折各縣市折後價目表",
-        "深層單卡頁 URL"
+        "合約車商定價 4 折各縣市折後價目表"
       ],
       "provenance": {
         "last_checked_at": "2026-12-28T12:00:00+08:00",
         "last_changed_at": "2026-12-28T12:00:00+08:00",
         "extraction_method": "verified_official_research",
         "source_quote": "GLORY+世界卡國外實體外幣 3.2% 無上限；一般機接 2 次／理財戶 3 次／高資產 6 次；PP 攜伴 US$29/人次"
+      },
+      "airport_versions": {
+        "transfer": [
+          {
+            "period": {
+              "from": "2027-01-01",
+              "to": "2027-12-31"
+            },
+            "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565703774249",
+            "details": {
+              "activity_details": "一般提前 3 個工作天，指定連假提前 7 個工作天預約。一般戶正、附卡各 2 趟，GLORY+ 依財管級別另有 3 或 6 趟方案。年度加贈與自費以 2027 條款適用條件及 路線價目為準。",
+              "paid_fee_summary": "依 2027 官網適用專案與車商報價。",
+              "paid_fee_min_twd": null,
+              "surcharges_summary": null,
+              "policy_ref": null,
+              "network_fallback_ref": null
+            }
+          }
+        ]
       }
     },
     {
@@ -396,7 +440,7 @@
       "inclusion_tag": "standard",
       "status": "active",
       "invitation_only": false,
-      "official_url": "https://card.firstbank.com.tw",
+      "official_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690685988",
       "effective_period": {
         "from": "2026-01-01",
         "to": "2026-12-31",
@@ -415,9 +459,9 @@
       "cashback": {
         "has_cashback": true,
         "domestic_rate_pct": null,
-        "overseas_rate_pct": 1.0,
+        "overseas_rate_pct": 1,
         "domestic_summary": null,
-        "overseas_summary": "國外實體外幣 1% 現金無上限（另加 6 倍紅利，合稱最高 3.4%）",
+        "overseas_summary": "2026 海外實體外幣消費 1% 現金回饋，另有紅利點數",
         "caps_and_conditions": "國內一般消費採紅利（每 NT$15=1 點，館內 4 倍）；精選通路 3%（月上限 300）、館內台灣 Pay 10%（月上限 300）",
         "alt_reward_type": "紅利積點",
         "alt_reward_summary": "國內 NT$15＝1 點，義享館內 4 倍無上限"
@@ -432,7 +476,8 @@
         "paid_fee_summary": "合約車商定價 4 折（春節 75 折，各區折後金額待爬取確認）",
         "paid_fee_min_twd": 528,
         "surcharges_summary": "夜間 +NT$200、七人座／進口車 +NT$300",
-        "network_fallback_ref": "mastercard-world-2026"
+        "network_fallback_ref": "mastercard-world-2026",
+        "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565703774249"
       },
       "airport_lounge": {
         "policy_ref": "firstbank-pp-transfer-2026",
@@ -449,7 +494,12 @@
         "paid_fee_domestic_twd": 900,
         "paid_fee_overseas_twd": 900,
         "paid_fee_companion_twd": null,
-        "points_redemption_note": "紅利 15,000 點兌換 1 次"
+        "points_redemption_note": "紅利 15,000 點兌換 1 次",
+        "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690708058",
+        "period": {
+          "from": "2026-01-01",
+          "to": "2027-03-31"
+        }
       },
       "needs_crawl_verification": [
         "合約車商定價 4 折各區價目表"
@@ -459,6 +509,25 @@
         "last_changed_at": "2026-12-28T12:00:00+08:00",
         "extraction_method": "verified_official_research",
         "source_quote": "義享天地聯名卡（世界卡）年滿 30 萬或館內滿 20 萬免年費；國外實體 1% 現金＋6 倍紅利"
+      },
+      "airport_versions": {
+        "transfer": [
+          {
+            "period": {
+              "from": "2027-01-01",
+              "to": "2027-12-31"
+            },
+            "source_url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565703774249",
+            "details": {
+              "activity_details": "一般戶正、附卡各 2 趟。一般提前 3 個工作天，指定連假提前 7 個工作天預約。年度加贈依 2027 官網條款。",
+              "paid_fee_summary": "依 2027 官網適用專案與車商報價。",
+              "paid_fee_min_twd": null,
+              "surcharges_summary": null,
+              "policy_ref": null,
+              "network_fallback_ref": null
+            }
+          }
+        ]
       }
     },
     {
@@ -1477,7 +1546,7 @@
       "inclusion_tag": "standard",
       "status": "active",
       "invitation_only": false,
-      "official_url": "https://www.tbb.com.tw/zh-tw/personal/cards",
+      "official_url": "https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/visa-infinite-creditcard",
       "effective_period": {
         "from": "2026-07-01",
         "to": "2026-12-31",
@@ -1512,8 +1581,9 @@
         "activity_details": "2026/07/01 全新上市；含松山、桃園、清泉崗、小港機場；全鋒汽車預約（連假 7 工作日前）",
         "paid_fee_summary": "依全鋒「持卡人自費－加價費用表」計費（待爬取確認）；另可走 Visa 無限卡 3 折起（NT$475 起）",
         "paid_fee_min_twd": 475,
-        "surcharges_summary": "春節期間每件加價約 NT$400",
-        "network_fallback_ref": "visa-infinite-2026"
+        "surcharges_summary": "夜間 NT$200，兒童安全座椅 NT$300；跨區與連假依官網年度收費表。",
+        "network_fallback_ref": "visa-infinite-2026",
+        "source_url": "https://www.tbb.com.tw/zh-tw/personal/cards/rights-services/benefits/airport-pickup"
       },
       "airport_lounge": {
         "policy_ref": null,
@@ -1525,16 +1595,20 @@
         "free_visits_display": "正附卡分計，每人最高 8 次／年",
         "companion_free_count": 0,
         "eligibility_rules": "二擇一：①前 3 月單筆機票或 80% 團費滿 NT$20,000；②當年合併一般消費每滿 NT$150,000 獲 1 次",
-        "activity_details": "實體 PP 卡須出國前 14 工作天致電申請；免費僅限持卡人本人",
+        "activity_details": "單趟旅程限一次，正、附卡分計。請於出國前 14 個工作天申請實體 Priority Pass。",
         "paid_fee_summary": "未達資格、超次、未出示實體卡或攜伴（不論大小）一律 NT$900／人次",
         "paid_fee_domestic_twd": 900,
         "paid_fee_overseas_twd": 900,
         "paid_fee_companion_twd": 900,
-        "points_redemption_note": null
+        "points_redemption_note": null,
+        "source_url": "https://www.tbb.com.tw/zh-tw/personal/cards/rights-services/benefits/airport-vip",
+        "period": {
+          "from": "2026-07-01",
+          "to": "2027-12-31"
+        }
       },
       "needs_crawl_verification": [
-        "全鋒福企無限卡專屬自費價目表",
-        "福企無限卡深層單卡 HTML URL"
+        "全鋒福企無限卡專屬自費價目表"
       ],
       "provenance": {
         "last_checked_at": "2026-12-28T12:00:00+08:00",
@@ -2427,7 +2501,8 @@
         "paid_fee_summary": "未達門檻／超次依肯驛各區定價自帳戶扣款；另符合 Visa 條件享 NT$475 起",
         "paid_fee_min_twd": 475,
         "surcharges_summary": "夜間／連假／跨區依肯驛價目表",
-        "network_fallback_ref": "visa-infinite-2026"
+        "network_fallback_ref": "visa-infinite-2026",
+        "source_url": "https://www.o-bank.com/web/Event/visa_infinite/index.html"
       },
       "airport_lounge": {
         "policy_ref": null,
@@ -2440,21 +2515,60 @@
         "free_visits_display": "每年最高 4 次（每次達標 2 次）",
         "companion_free_count": 0,
         "eligibility_rules": "同機場接送門檻（前 6 月單筆機票/團費滿 1 萬 且 前 1 月一般消費滿 1 萬）",
-        "activity_details": "每次限攜伴 1 位扣抵免費次數；⚠️ 2027/01/01 起啟用全新機場貴賓室服務平台",
+        "activity_details": "2026 年每次限攜伴 1 位，依條款扣抵免費次數。",
         "paid_fee_summary": "未達門檻自費 NT$1,200／次；免費次數不足攜伴／超次 US$35／人次",
         "paid_fee_domestic_twd": 1200,
         "paid_fee_overseas_twd": 1200,
         "paid_fee_companion_twd": null,
-        "points_redemption_note": null
+        "points_redemption_note": null,
+        "source_url": "https://www.o-bank.com/web/Event/visa_infinite/index.html"
       },
-      "needs_crawl_verification": [
-        "2027/01/01 新貴賓室平台規則公告"
-      ],
+      "needs_crawl_verification": [],
       "provenance": {
         "last_checked_at": "2026-12-28T12:00:00+08:00",
         "last_changed_at": "2026-12-28T12:00:00+08:00",
         "extraction_method": "verified_official_research",
         "source_quote": "邀請制 Visa 無限卡簽帳金融卡；國內 1.5%、海外 2.5% 無上限；機接 6 次、貴賓室 4 次"
+      },
+      "airport_versions": {
+        "transfer": [
+          {
+            "period": {
+              "from": "2027-01-01",
+              "to": "2027-06-30"
+            },
+            "source_url": "https://www.o-bank.com/web/Event/visa_infinite/index.html",
+            "details": {
+              "eligibility_rules": "使用月份往前 6 個月內（含當月），單筆機票、團費或指定旅遊／訂房平台消費達 NT$15,000。使用月份之前 1 個月一般消費累計也須達 NT$15,000，排除指定旅遊消費。",
+              "activity_details": "單趟符合門檻可用 2 次。2027 年度最高 6 次。須事前預約指定機場四人座。",
+              "paid_fee_summary": "未達門檻時按肯驛實際接送價格從帳戶扣款。",
+              "paid_fee_min_twd": null,
+              "network_fallback_ref": null,
+              "surcharges_summary": null
+            }
+          }
+        ],
+        "lounge": [
+          {
+            "period": {
+              "from": "2027-01-01",
+              "to": "2027-06-30"
+            },
+            "source_url": "https://www.o-bank.com/web/Event/visa_infinite/index.html",
+            "details": {
+              "eligibility_rules": "使用月份往前 6 個月內（含當月），單筆機票、團費或指定旅遊／訂房平台消費達 NT$15,000。使用月份之前 1 個月一般消費累計也須達 NT$15,000，排除指定旅遊消費。",
+              "activity_details": "單趟符合門檻可用 2 次。2027 年度最高 4 次。須先申請 U.First 貴賓室電子卡。",
+              "paid_fee_summary": "未達門檻時依現場方案自費入場。",
+              "lounge_systems": [
+                "U.First"
+              ],
+              "paid_fee_domestic_twd": null,
+              "paid_fee_overseas_twd": null,
+              "paid_fee_companion_twd": null,
+              "companion_free_count": 0
+            }
+          }
+        ]
       }
     },
     {
@@ -2468,7 +2582,7 @@
       "inclusion_tag": "standard",
       "status": "active",
       "invitation_only": false,
-      "official_url": "https://www.hsbc.com.tw/credit-cards/products/infinite-travel/",
+      "official_url": "https://www.hsbc.com.tw/credit-cards/products/travel/visa-infinite/",
       "effective_period": {
         "from": "2026-01-01",
         "to": "2026-12-31",
@@ -2504,25 +2618,35 @@
         "paid_fee_summary": "超次／未達門檻按配合廠商定價計入帳單，或另用 Visa 無限卡組織價 NT$475 起",
         "paid_fee_min_twd": 475,
         "surcharges_summary": "夜間／連假／跨區依全鋒公告",
-        "network_fallback_ref": "visa-infinite-2026"
+        "network_fallback_ref": null,
+        "source_url": "https://www.hsbc.com.tw/credit-cards/benefits/airport-transfer/",
+        "period": {
+          "from": "2026-07-01",
+          "to": "2027-06-30"
+        }
       },
       "airport_lounge": {
         "policy_ref": null,
         "has_free_offer": true,
         "lounge_systems": [
-          "LoungeKey",
+          "Priority Pass",
           "東方宇逸"
         ],
         "free_visits_per_year_max": 8,
         "free_visits_display": "正卡本人每年 8 次",
         "companion_free_count": 0,
         "eligibility_rules": "須以本卡刷當次國際機票全額或 80% 以上國外團費",
-        "activity_details": "LoungeKey（經全鋒）＋桃機二航東方宇逸（經 aeroride）；限正卡人本人",
-        "paid_fee_summary": "超次／未達門檻／冒用追收約 NT$850–1,050／人次（加購龍騰 Visa 專案 NT$399 起）",
-        "paid_fee_domestic_twd": 850,
-        "paid_fee_overseas_twd": 850,
-        "paid_fee_companion_twd": 850,
-        "points_redemption_note": null
+        "activity_details": "正卡持卡人須以旅人無限卡支付合格旅費。新貴通或東方宇逸適用各自入場、預約與自費規則。",
+        "paid_fee_summary": "依選用的貴賓室、攜伴與自費方案查官網。",
+        "paid_fee_domestic_twd": null,
+        "paid_fee_overseas_twd": null,
+        "paid_fee_companion_twd": null,
+        "points_redemption_note": null,
+        "source_url": "https://www.hsbc.com.tw/credit-cards/benefits/lounge-services/",
+        "period": {
+          "from": "2026-07-01",
+          "to": "2027-06-30"
+        }
       },
       "needs_crawl_verification": [],
       "provenance": {
@@ -5652,7 +5776,8 @@
         "paid_fee_summary": "超次依台新卡友自費專案報價",
         "paid_fee_min_twd": 475,
         "surcharges_summary": "依全鋒公告",
-        "network_fallback_ref": "visa-infinite-2026"
+        "network_fallback_ref": "visa-infinite-2026",
+        "source_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg007/card001/"
       },
       "airport_lounge": {
         "policy_ref": "taishin-lounge-2026",
@@ -5671,7 +5796,8 @@
         "paid_fee_domestic_twd": 900,
         "paid_fee_overseas_twd": 1000,
         "paid_fee_companion_twd": 900,
-        "points_redemption_note": null
+        "points_redemption_note": null,
+        "source_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg007/card001/"
       },
       "needs_crawl_verification": [],
       "provenance": {
@@ -5679,6 +5805,43 @@
         "last_changed_at": "2026-12-28T12:00:00+08:00",
         "extraction_method": "verified_official_research",
         "source_quote": "正卡 NT$25,000（年刷 60 萬抵正卡）；國內 1%、海外 2.2% 無上限；機接 6 次、貴賓室 12 次"
+      },
+      "airport_versions": {
+        "transfer": [
+          {
+            "period": {
+              "from": "2027-01-01",
+              "to": "2027-12-31"
+            },
+            "source_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg007/card001/",
+            "details": {
+              "eligibility_rules": "使用前六個月內（含當月）刷當次機票或團費合計 NT$16,000，可享 2 趟，正附合計年度最多 6 趟。",
+              "activity_details": "需提前預約，國內機場單程分開計次。指定區域及假日以官網預約條款為準。",
+              "network_fallback_ref": null,
+              "surcharges_summary": null,
+              "paid_fee_min_twd": null
+            }
+          }
+        ],
+        "lounge": [
+          {
+            "period": {
+              "from": "2027-01-01",
+              "to": "2027-12-31"
+            },
+            "source_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg007/card001/",
+            "details": {
+              "eligibility_rules": "使用前六個月內（含當月）：國內以同卡號刷當次機票或團費任一筆；海外環亞須合計 NT$30,000。",
+              "activity_details": "以同卡號查驗，正附卡分別計算各自年度用量。",
+              "free_visits_per_year_max": 12,
+              "free_visits_display": "每卡年度最多 12 次",
+              "paid_fee_summary": "未達資格或攜伴按合作貴賓室條款收費。",
+              "paid_fee_domestic_twd": null,
+              "paid_fee_overseas_twd": null,
+              "paid_fee_companion_twd": null
+            }
+          }
+        ]
       }
     },
     {
@@ -5980,6 +6143,27 @@
         "last_changed_at": "2026-12-28T12:00:00+08:00",
         "extraction_method": "verified_official_research",
         "source_quote": "年刷 30 萬免 1 張正卡；貴賓室最高 4 次（前 6 月機票/團費滿 3 萬）"
+      },
+      "airport_versions": {
+        "lounge": [
+          {
+            "period": {
+              "from": "2027-01-01",
+              "to": "2027-12-31"
+            },
+            "source_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg014/card0001/",
+            "details": {
+              "eligibility_rules": "使用前六個月（含當月）以同卡號刷當次旅費合計 NT$30,000。單趟可擇環亞或東方宇逸一次。",
+              "activity_details": "適用臺灣合作國際機場貴賓室，年度四次。",
+              "free_visits_per_year_max": 4,
+              "free_visits_display": "年度最多 4 次",
+              "paid_fee_summary": "非免費項目依各貴賓室條款。",
+              "paid_fee_domestic_twd": null,
+              "paid_fee_overseas_twd": null,
+              "paid_fee_companion_twd": null
+            }
+          }
+        ]
       }
     },
     {
@@ -6055,6 +6239,27 @@
         "last_changed_at": "2026-12-28T12:00:00+08:00",
         "extraction_method": "verified_official_research",
         "source_quote": "權益同新光三越無限卡；Mastercard 世界卡組織"
+      },
+      "airport_versions": {
+        "lounge": [
+          {
+            "period": {
+              "from": "2027-01-01",
+              "to": "2027-12-31"
+            },
+            "source_url": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg014/card0001/",
+            "details": {
+              "eligibility_rules": "使用前六個月（含當月）以同卡號刷當次旅費合計 NT$30,000。單趟可擇環亞或東方宇逸一次。",
+              "activity_details": "適用臺灣合作國際機場貴賓室，年度四次。",
+              "free_visits_per_year_max": 4,
+              "free_visits_display": "年度最多 4 次",
+              "paid_fee_summary": "非免費項目依各貴賓室條款。",
+              "paid_fee_domestic_twd": null,
+              "paid_fee_overseas_twd": null,
+              "paid_fee_companion_twd": null
+            }
+          }
+        ]
       }
     },
     {

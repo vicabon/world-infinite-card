@@ -1,6 +1,7 @@
 """Unit tests for the zero-token-first WorldInfinityCard update pipeline."""
 from __future__ import annotations
 
+from copy import deepcopy
 from pathlib import Path
 import tempfile
 import unittest
@@ -14,6 +15,7 @@ from scraper.diff_engine import (
     extract_four_sections,
 )
 from scraper.llm_fallback import run_micro_diff_llm, verify_provenance_quotes
+from scraper.run_update import FUQI_URL, apply_verified_changes, load_json
 from scraper.validator import DATA_DIR, validate_all
 
 
@@ -25,6 +27,29 @@ class TestDataIntegrity(unittest.TestCase):
     def test_anti_shrinkage_gate_triggers(self) -> None:
         errors = validate_all(DATA_DIR, previous_card_count=500)
         self.assertTrue(any("Anti-shrinkage gate" in e for e in errors))
+
+
+class TestProductScopedUpdate(unittest.TestCase):
+    def test_base_rate_changes_only_when_official_summary_and_details_agree(self) -> None:
+        cards = load_json(DATA_DIR / "cards.json")
+        original = deepcopy(cards)
+        current = next(card for card in cards["cards"] if card["id"] == "tbb-fuqi-infinite")
+        proposed = current["cashback"]["domestic_rate_pct"] + 0.1
+        header = "福企無限卡 一般消費回饋無上限"
+        summary = f"國內一般消費享{proposed:g}％回饋無上限"
+        details = f"國內一般消費回饋 {proposed:g}% ，無回饋上限"
+        checked_at = "2027-01-05T12:00:00+08:00"
+
+        self.assertFalse(apply_verified_changes(FUQI_URL, f"{header} {summary}", cards, checked_at))
+        self.assertFalse(apply_verified_changes(
+            FUQI_URL, f"{header} {summary} 國內一般消費回饋 19%，無回饋上限", cards, checked_at,
+        ))
+        self.assertEqual(cards, original)
+        self.assertTrue(apply_verified_changes(FUQI_URL, f"{header} {summary} {details}", cards, checked_at))
+        self.assertAlmostEqual(current["cashback"]["domestic_rate_pct"], proposed)
+        self.assertEqual(current["cashback"]["domestic_summary"], f"國內一般消費 {proposed:g}% 無上限")
+        changed = [left["id"] for left, right in zip(cards["cards"], original["cards"]) if left != right]
+        self.assertEqual(changed, ["tbb-fuqi-infinite"])
 
 
 class TestDiffEngine(unittest.TestCase):

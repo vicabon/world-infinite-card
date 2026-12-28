@@ -61,6 +61,42 @@ export interface SharedPolicy {
   source_url: string;
 }
 
+export interface AirportOffer {
+  policy_ref: string | null;
+  has_free_offer: boolean;
+  eligibility_rules: string;
+  activity_details: string;
+  paid_fee_summary: string;
+  period?: { from: string; to: string };
+  source_url?: string;
+  unavailable_on_date?: boolean;
+}
+
+export interface AirportTransfer extends AirportOffer {
+  free_trips_per_year_max: number | null;
+  free_trips_display: string;
+  paid_fee_min_twd: number | null;
+  surcharges_summary: string | null;
+  network_fallback_ref: string | null;
+}
+
+export interface AirportLounge extends AirportOffer {
+  lounge_systems: string[];
+  free_visits_per_year_max: number | null;
+  free_visits_display: string;
+  companion_free_count: number;
+  paid_fee_domestic_twd: number | null;
+  paid_fee_overseas_twd: number | null;
+  paid_fee_companion_twd: number | null;
+  points_redemption_note: string | null;
+}
+
+export interface AirportVersion<T extends AirportOffer> {
+  period: { from: string; to: string };
+  source_url: string;
+  details: Partial<T>;
+}
+
 export interface CardRecord {
   id: string;
   bank_id: string;
@@ -98,32 +134,11 @@ export interface CardRecord {
     alt_reward_type: string | null;
     alt_reward_summary: string | null;
   };
-  airport_transfer: {
-    policy_ref: string | null;
-    has_free_offer: boolean;
-    free_trips_per_year_max: number | null;
-    free_trips_display: string;
-    eligibility_rules: string;
-    activity_details: string;
-    paid_fee_summary: string;
-    paid_fee_min_twd: number | null;
-    surcharges_summary: string | null;
-    network_fallback_ref: string | null;
-  };
-  airport_lounge: {
-    policy_ref: string | null;
-    has_free_offer: boolean;
-    lounge_systems: string[];
-    free_visits_per_year_max: number | null;
-    free_visits_display: string;
-    companion_free_count: number;
-    eligibility_rules: string;
-    activity_details: string;
-    paid_fee_summary: string;
-    paid_fee_domestic_twd: number | null;
-    paid_fee_overseas_twd: number | null;
-    paid_fee_companion_twd: number | null;
-    points_redemption_note: string | null;
+  airport_transfer: AirportTransfer;
+  airport_lounge: AirportLounge;
+  airport_versions?: {
+    transfer?: AirportVersion<AirportTransfer>[];
+    lounge?: AirportVersion<AirportLounge>[];
   };
   needs_crawl_verification: string[];
   provenance: {

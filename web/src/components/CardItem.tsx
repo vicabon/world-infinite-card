@@ -43,11 +43,8 @@ export function CardItem({
               </span>
             )}
           </div>
-          <h3
-            onClick={() => onOpenDetail(card)}
-            className="mt-1 cursor-pointer text-base font-bold leading-snug text-slate-900 group-hover:text-amber-700 dark:text-white dark:group-hover:text-gold-300"
-          >
-            {card.card_name}
+          <h3 className="mt-1 text-base font-bold leading-snug text-slate-900 group-hover:text-amber-700 dark:text-white dark:group-hover:text-gold-300">
+            <button type="button" className="text-left" onClick={() => onOpenDetail(card)}>{card.card_name}</button>
           </h3>
         </div>
         <button
@@ -75,36 +72,25 @@ export function CardItem({
 
       {/* Sections */}
       <div className="mt-4 flex-1 space-y-3 text-sm">
-        {/* 1. Annual Fee (Strictly hide waiver_rules when waivable === false) */}
-        <div className="rounded-xl bg-slate-50 p-3 dark:bg-obsidian-850">
-          <div className="flex items-center justify-between gap-2">
-            <span className="flex items-center gap-1.5 text-xs font-semibold text-slate-500 dark:text-slate-400">
-              <CreditCard className="h-3.5 w-3.5" /> 年費標準
-            </span>
-            {fee.waivable ? (
+        {fee.waivable && (
+          <div className="rounded-xl bg-slate-50 p-3 dark:bg-obsidian-850">
+            <div className="flex items-center justify-between gap-2">
+              <span className="flex items-center gap-1.5 text-xs font-semibold text-slate-500 dark:text-slate-400">
+                <CreditCard className="h-3.5 w-3.5" /> 年費減免
+              </span>
               <span className="rounded-full bg-emerald-500/10 px-2 py-0.5 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300">
-                {fee.first_year_free ? "首年免・可減免" : "可減免"}
+                {fee.first_year_free ? "首年免年費" : "可減免"}
               </span>
-            ) : (
-              <span className="rounded-full bg-rose-500/10 px-2 py-0.5 text-[11px] font-semibold text-rose-700 dark:text-rose-300">
-                不可減免
-              </span>
+            </div>
+            <div className="mt-1.5 flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
+              <span className="font-bold text-slate-900 dark:text-white">正卡 {formatTwd(fee.primary_twd)}</span>
+              <span className="text-xs text-slate-500 dark:text-slate-400">附卡 {formatTwd(fee.supplementary_twd)}</span>
+            </div>
+            {fee.waiver_rules && (
+              <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">{fee.waiver_rules}</p>
             )}
           </div>
-          <div className="mt-1.5 flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
-            <span className="font-bold text-slate-900 dark:text-white">
-              正卡 {formatTwd(fee.primary_twd)}
-            </span>
-            <span className="text-xs text-slate-500 dark:text-slate-400">
-              附卡 {formatTwd(fee.supplementary_twd)}
-            </span>
-          </div>
-          {fee.waivable && fee.waiver_rules && (
-            <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-              {fee.waiver_rules}
-            </p>
-          )}
-        </div>
+        )}
 
         {/* 2. Cashback (Strictly hidden when has_cashback === false) */}
         {cb.has_cashback && (
