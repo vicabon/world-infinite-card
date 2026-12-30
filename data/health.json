@@ -1,6 +1,6 @@
 {
   "version": "2026.12",
-  "last_sync_at": "2026-12-29T12:40:32+08:00",
+  "last_sync_at": "2026-12-30T11:33:02+08:00",
   "listed_banks_count": 37,
   "independent_issuers_count": 1,
   "total_cards": 108,
@@ -47,11 +47,11 @@
       "bank_name": "第一商業銀行",
       "tier": "A",
       "card_count": 2,
-      "status": "ok",
-      "last_checked_at": "2026-12-28T13:17:17+08:00",
-      "last_http_status": 200,
+      "status": "blocked_manual_required",
+      "last_checked_at": "2026-12-30T11:33:02+08:00",
+      "last_http_status": 403,
       "tokens_used": 0,
-      "message": "來源 4 筆，讀取成功 4 筆"
+      "message": "來源 4 筆，讀取成功 0 筆"
     },
     {
       "bank_id": "hncb",
@@ -377,8 +377,8 @@
       "bank_name": "中國信託商業銀行",
       "tier": "A",
       "card_count": 21,
-      "status": "error",
-      "last_checked_at": "2026-12-29T12:40:32+08:00",
+      "status": "blocked_manual_required",
+      "last_checked_at": "2026-12-30T11:33:02+08:00",
       "last_http_status": 202,
       "tokens_used": 0,
       "message": "來源 2 筆，讀取成功 0 筆"
