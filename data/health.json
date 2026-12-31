@@ -1,6 +1,6 @@
 {
   "version": "2026.12",
-  "last_sync_at": "2026-12-31T11:56:10+08:00",
+  "last_sync_at": "2027-01-01T00:19:04+08:00",
   "listed_banks_count": 37,
   "independent_issuers_count": 1,
   "total_cards": 108,
@@ -14,11 +14,11 @@
       "bank_name": "臺灣銀行",
       "tier": "B",
       "card_count": 0,
-      "status": "ok",
-      "last_checked_at": "2026-12-28T13:17:17+08:00",
-      "last_http_status": 200,
+      "status": "error",
+      "last_checked_at": "2027-01-01T00:19:04+08:00",
+      "last_http_status": null,
       "tokens_used": 0,
-      "message": "來源 1 筆，讀取成功 1 筆"
+      "message": "來源 1 筆，讀取成功 0 筆"
     },
     {
       "bank_id": "landbank",
@@ -47,22 +47,22 @@
       "bank_name": "第一商業銀行",
       "tier": "A",
       "card_count": 2,
-      "status": "ok",
-      "last_checked_at": "2026-12-31T11:44:18+08:00",
+      "status": "partial",
+      "last_checked_at": "2027-01-01T00:19:04+08:00",
       "last_http_status": 200,
       "tokens_used": 0,
-      "message": "來源 4 筆，讀取成功 4 筆"
+      "message": "來源 4 筆，讀取成功 3 筆"
     },
     {
       "bank_id": "hncb",
       "bank_name": "華南商業銀行",
       "tier": "A",
       "card_count": 7,
-      "status": "ok",
-      "last_checked_at": "2026-12-31T11:44:18+08:00",
-      "last_http_status": 200,
+      "status": "error",
+      "last_checked_at": "2027-01-01T00:19:04+08:00",
+      "last_http_status": null,
       "tokens_used": 0,
-      "message": "來源 2 筆，讀取成功 2 筆"
+      "message": "來源 2 筆，讀取成功 0 筆"
     },
     {
       "bank_id": "chb",
@@ -91,22 +91,22 @@
       "bank_name": "臺灣中小企業銀行",
       "tier": "A",
       "card_count": 1,
-      "status": "ok",
-      "last_checked_at": "2026-12-28T12:34:45+08:00",
+      "status": "partial",
+      "last_checked_at": "2027-01-01T00:19:04+08:00",
       "last_http_status": 200,
       "tokens_used": 0,
-      "message": "來源 4 筆，讀取成功 4 筆"
+      "message": "來源 4 筆，讀取成功 2 筆"
     },
     {
       "bank_id": "scsb",
       "bank_name": "上海商業儲蓄銀行",
       "tier": "A",
       "card_count": 3,
-      "status": "ok",
-      "last_checked_at": "2026-12-28T13:17:17+08:00",
-      "last_http_status": 200,
+      "status": "error",
+      "last_checked_at": "2027-01-01T00:19:04+08:00",
+      "last_http_status": null,
       "tokens_used": 0,
-      "message": "來源 3 筆，讀取成功 3 筆"
+      "message": "來源 3 筆，讀取成功 0 筆"
     },
     {
       "bank_id": "fubon",
@@ -267,22 +267,22 @@
       "bank_name": "陽信商業銀行",
       "tier": "A",
       "card_count": 1,
-      "status": "partial",
-      "last_checked_at": "2026-12-28T13:17:17+08:00",
-      "last_http_status": 200,
+      "status": "error",
+      "last_checked_at": "2027-01-01T00:19:04+08:00",
+      "last_http_status": 403,
       "tokens_used": 0,
-      "message": "來源 2 筆，讀取成功 1 筆"
+      "message": "來源 2 筆，讀取成功 0 筆"
     },
     {
       "bank_id": "bop",
       "bank_name": "板信商業銀行",
       "tier": "C",
       "card_count": 0,
-      "status": "ok",
-      "last_checked_at": "2026-12-28T13:17:17+08:00",
-      "last_http_status": 200,
+      "status": "blocked_manual_required",
+      "last_checked_at": "2027-01-01T00:19:04+08:00",
+      "last_http_status": 403,
       "tokens_used": 0,
-      "message": "來源 1 筆，讀取成功 1 筆"
+      "message": "來源 1 筆，讀取成功 0 筆"
     },
     {
       "bank_id": "ubot",
@@ -300,11 +300,11 @@
       "bank_name": "遠東國際商業銀行",
       "tier": "A",
       "card_count": 5,
-      "status": "ok",
-      "last_checked_at": "2026-12-31T11:56:10+08:00",
-      "last_http_status": 200,
+      "status": "error",
+      "last_checked_at": "2027-01-01T00:19:04+08:00",
+      "last_http_status": null,
       "tokens_used": 0,
-      "message": "來源 1 筆，讀取成功 1 筆"
+      "message": "來源 1 筆，讀取成功 0 筆"
     },
     {
       "bank_id": "yuanta",
@@ -322,11 +322,11 @@
       "bank_name": "永豐商業銀行",
       "tier": "A",
       "card_count": 4,
-      "status": "ok",
-      "last_checked_at": "2026-12-28T13:17:17+08:00",
-      "last_http_status": 200,
+      "status": "error",
+      "last_checked_at": "2027-01-01T00:19:04+08:00",
+      "last_http_status": null,
       "tokens_used": 0,
-      "message": "來源 2 筆，讀取成功 2 筆"
+      "message": "來源 2 筆，讀取成功 0 筆"
     },
     {
       "bank_id": "esun",
@@ -377,8 +377,8 @@
       "bank_name": "中國信託商業銀行",
       "tier": "A",
       "card_count": 21,
-      "status": "blocked_manual_required",
-      "last_checked_at": "2026-12-30T11:33:02+08:00",
+      "status": "error",
+      "last_checked_at": "2027-01-01T00:19:04+08:00",
       "last_http_status": 202,
       "tokens_used": 0,
       "message": "來源 2 筆，讀取成功 0 筆"
