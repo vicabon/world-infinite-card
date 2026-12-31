@@ -1,6 +1,6 @@
 {
   "version": "2026.12",
-  "last_sync_at": "2026-12-30T11:33:02+08:00",
+  "last_sync_at": "2026-12-31T11:44:18+08:00",
   "listed_banks_count": 37,
   "independent_issuers_count": 1,
   "total_cards": 108,
@@ -47,22 +47,22 @@
       "bank_name": "第一商業銀行",
       "tier": "A",
       "card_count": 2,
-      "status": "blocked_manual_required",
-      "last_checked_at": "2026-12-30T11:33:02+08:00",
-      "last_http_status": 403,
+      "status": "ok",
+      "last_checked_at": "2026-12-31T11:44:18+08:00",
+      "last_http_status": 200,
       "tokens_used": 0,
-      "message": "來源 4 筆，讀取成功 0 筆"
+      "message": "來源 4 筆，讀取成功 4 筆"
     },
     {
       "bank_id": "hncb",
       "bank_name": "華南商業銀行",
       "tier": "A",
       "card_count": 7,
-      "status": "error",
-      "last_checked_at": "2026-12-29T12:40:32+08:00",
-      "last_http_status": null,
+      "status": "ok",
+      "last_checked_at": "2026-12-31T11:44:18+08:00",
+      "last_http_status": 200,
       "tokens_used": 0,
-      "message": "來源 2 筆，讀取成功 0 筆"
+      "message": "來源 2 筆，讀取成功 2 筆"
     },
     {
       "bank_id": "chb",
@@ -289,22 +289,22 @@
       "bank_name": "聯邦商業銀行",
       "tier": "A",
       "card_count": 9,
-      "status": "ok",
-      "last_checked_at": "2026-12-28T13:17:17+08:00",
+      "status": "partial",
+      "last_checked_at": "2026-12-31T11:44:18+08:00",
       "last_http_status": 200,
       "tokens_used": 0,
-      "message": "來源 2 筆，讀取成功 2 筆"
+      "message": "來源 2 筆，讀取成功 1 筆"
     },
     {
       "bank_id": "feib",
       "bank_name": "遠東國際商業銀行",
       "tier": "A",
       "card_count": 5,
-      "status": "ok",
-      "last_checked_at": "2026-12-28T13:17:17+08:00",
-      "last_http_status": 200,
+      "status": "error",
+      "last_checked_at": "2026-12-31T11:44:18+08:00",
+      "last_http_status": null,
       "tokens_used": 0,
-      "message": "來源 1 筆，讀取成功 1 筆"
+      "message": "來源 1 筆，讀取成功 0 筆"
     },
     {
       "bank_id": "yuanta",
@@ -355,11 +355,11 @@
       "bank_name": "星展（台灣）商業銀行",
       "tier": "A",
       "card_count": 5,
-      "status": "ok",
-      "last_checked_at": "2026-12-28T13:17:17+08:00",
-      "last_http_status": 200,
+      "status": "blocked_manual_required",
+      "last_checked_at": "2026-12-31T11:44:18+08:00",
+      "last_http_status": 403,
       "tokens_used": 0,
-      "message": "來源 3 筆，讀取成功 3 筆"
+      "message": "來源 3 筆，讀取成功 0 筆"
     },
     {
       "bank_id": "taishin",
