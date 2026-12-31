@@ -1,6 +1,6 @@
 {
   "version": "2026.12",
-  "last_sync_at": "2026-12-31T11:44:18+08:00",
+  "last_sync_at": "2026-12-31T11:56:10+08:00",
   "listed_banks_count": 37,
   "independent_issuers_count": 1,
   "total_cards": 108,
@@ -300,11 +300,11 @@
       "bank_name": "遠東國際商業銀行",
       "tier": "A",
       "card_count": 5,
-      "status": "error",
-      "last_checked_at": "2026-12-31T11:44:18+08:00",
-      "last_http_status": null,
+      "status": "ok",
+      "last_checked_at": "2026-12-31T11:56:10+08:00",
+      "last_http_status": 200,
       "tokens_used": 0,
-      "message": "來源 1 筆，讀取成功 0 筆"
+      "message": "來源 1 筆，讀取成功 1 筆"
     },
     {
       "bank_id": "yuanta",
