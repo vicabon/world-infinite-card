@@ -1,6 +1,6 @@
 {
   "version": "2026.12",
-  "last_sync_at": "2027-01-01T00:19:04+08:00",
+  "last_sync_at": "2027-01-01T11:50:01+08:00",
   "listed_banks_count": 37,
   "independent_issuers_count": 1,
   "total_cards": 108,
@@ -58,11 +58,11 @@
       "bank_name": "華南商業銀行",
       "tier": "A",
       "card_count": 7,
-      "status": "error",
-      "last_checked_at": "2027-01-01T00:19:04+08:00",
-      "last_http_status": null,
+      "status": "ok",
+      "last_checked_at": "2027-01-01T11:50:01+08:00",
+      "last_http_status": 200,
       "tokens_used": 0,
-      "message": "來源 2 筆，讀取成功 0 筆"
+      "message": "來源 2 筆，讀取成功 2 筆"
     },
     {
       "bank_id": "chb",
@@ -91,11 +91,11 @@
       "bank_name": "臺灣中小企業銀行",
       "tier": "A",
       "card_count": 1,
-      "status": "partial",
-      "last_checked_at": "2027-01-01T00:19:04+08:00",
+      "status": "ok",
+      "last_checked_at": "2027-01-01T11:50:01+08:00",
       "last_http_status": 200,
       "tokens_used": 0,
-      "message": "來源 4 筆，讀取成功 2 筆"
+      "message": "來源 4 筆，讀取成功 4 筆"
     },
     {
       "bank_id": "scsb",
@@ -322,11 +322,11 @@
       "bank_name": "永豐商業銀行",
       "tier": "A",
       "card_count": 4,
-      "status": "error",
-      "last_checked_at": "2027-01-01T00:19:04+08:00",
-      "last_http_status": null,
+      "status": "ok",
+      "last_checked_at": "2027-01-01T11:50:01+08:00",
+      "last_http_status": 200,
       "tokens_used": 0,
-      "message": "來源 2 筆，讀取成功 0 筆"
+      "message": "來源 2 筆，讀取成功 2 筆"
     },
     {
       "bank_id": "esun",
