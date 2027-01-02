@@ -132,7 +132,7 @@
     },
     "https://card.firstbank.com.tw/sites/card/zh_TW/1565690685886": {
       "etag": null,
-      "last_modified": "Fri, 01 Jan 2027 03:40:27 GMT",
+      "last_modified": "Sat, 02 Jan 2027 02:59:18 GMT",
       "section_hashes": {
         "annual_fee": "bbaf3334f104caae2463f53fceb008fb1f00d14a1377e11a6e7ff08af0b47084",
         "cashback": "0d4aa8468286abf201e295854164cacf34f12dc86dd5d4af1dfaf57998900f6a",
@@ -148,7 +148,7 @@
     },
     "https://card.firstbank.com.tw/sites/card/zh_TW/1565690685988": {
       "etag": null,
-      "last_modified": "Fri, 01 Jan 2027 03:20:02 GMT",
+      "last_modified": "Sat, 02 Jan 2027 03:32:20 GMT",
       "section_hashes": {
         "annual_fee": "132134df566096d2e48eb9c36370ae46cda0bfc8372b7772371fcf3c684f8a2d",
         "cashback": "8e3ca01f181b4eab51f02d26d6c6469c1ca57d5c3fbb76b6f8c4de57d69c93a8",
@@ -180,7 +180,7 @@
     },
     "https://card.firstbank.com.tw/sites/card/zh_TW/1565690708058": {
       "etag": null,
-      "last_modified": "Fri, 01 Jan 2027 03:50:28 GMT",
+      "last_modified": "Sat, 02 Jan 2027 03:32:24 GMT",
       "section_hashes": {
         "annual_fee": "5683777739a9e8328d550c519aae792bf9d34eebc5c1e89a1785bc06642c9875",
         "cashback": "110c317d98351d95396261a1141f8d12df517a0b13c1cad055696c832b7b59c8",
@@ -435,8 +435,8 @@
       }
     },
     "https://www.o-bank.com/web/Event/visa_infinite/index.html": {
-      "etag": "\"433435f14b99dd1:0\"",
-      "last_modified": "Thu, 31 Dec 2026 17:25:33 GMT",
+      "etag": "\"2f47b212159add1:0\"",
+      "last_modified": "Fri, 01 Jan 2027 17:25:18 GMT",
       "section_hashes": {
         "annual_fee": "04c02de26669c2ed5fa2326f01621b47e7145ff1dfe128e2a242149f2889803c",
         "cashback": "3d3d298aee4bbcdc08d0fb5f09b1902c2c236f06428c26c07b91e88073945238",
@@ -468,7 +468,7 @@
     },
     "https://www.hsbc.com.tw/credit-cards/products/premier/": {
       "etag": null,
-      "last_modified": "Thu, 31 Dec 2026 07:58:41 GMT",
+      "last_modified": "Thu, 31 Dec 2026 08:08:06 GMT",
       "section_hashes": {
         "annual_fee": "3f3121aef30c48495ea72a030fe6d152d62e90a7c1a53275d127b24d46af46a0",
         "cashback": "7bf7636680c0b1fe183ea7bfed9d97b791fefe9cfd289dcd04065124170359fa",
@@ -531,8 +531,8 @@
       }
     },
     "https://www.sc.com/tw/credit-cards/": {
-      "etag": "\"2a901-663e93f2db8e8\"",
-      "last_modified": "Thu, 31 Dec 2026 07:48:18 GMT",
+      "etag": "\"2a901-663fdbb299fc3\"",
+      "last_modified": "Fri, 01 Jan 2027 08:14:38 GMT",
       "section_hashes": {
         "annual_fee": "8f75395b1e2d3212414c57117e6bab29b523f8638e43edfbfde3a3675eae57fc",
         "cashback": "2d6e7147a876a5713cb5d7f30d1dc481363a32b1fbd8530b78293fb967493743",
@@ -547,8 +547,8 @@
       }
     },
     "https://www.sc.com/tw/credit-cards/beyond-card/": {
-      "etag": "\"3b163-663e9dfee974a\"",
-      "last_modified": "Thu, 31 Dec 2026 08:33:15 GMT",
+      "etag": "\"3b163-663fda3590235\"",
+      "last_modified": "Fri, 01 Jan 2027 08:07:58 GMT",
       "section_hashes": {
         "annual_fee": "a82ec777cf89f73a49e292d445ad4f450632f82f698d130af9c8e0e55daaa78c",
         "cashback": "9a4a8a5d0ef283ce8851118766e23e66ff86fb97137ef76c2a873d668b86d452",
@@ -599,13 +599,13 @@
       "last_modified": null,
       "section_hashes": {
         "annual_fee": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-        "cashback": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "cashback": "6bd6ffae6f3e554387f01d6559187c63fab7e8111d2730649193f099de40d3fc",
         "airport_transfer": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "airport_lounge": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
       },
       "section_texts": {
         "annual_fee": "",
-        "cashback": "",
+        "cashback": "海外分行\n海外分行\n匯享利3換匯外幣定存專案\n對理財投資有興趣的您，千萬不可錯過國內外市場的最新動態，台新天天為您提供最豐富的理財新聞，讓您掌握即時趨勢，重要資訊不漏接。",
         "airport_transfer": "",
         "airport_lounge": ""
       }
